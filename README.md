@@ -10,10 +10,10 @@
 ## 📷 Demo
 
 ### Login Screen
-![Login](img/Login Screen.png)
+![Login](img/Login%20Screen.png)
 
 ### Chat Interface 
-![Chat Query](img/Chat Interface.png)
+![Chat Query](img/Chat%20Interface.png)
 
 ---
 
