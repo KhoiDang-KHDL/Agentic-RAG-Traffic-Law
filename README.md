@@ -114,66 +114,64 @@ flowchart TD
     class Synthesizer synthesizer
 ```
 
-## 🌟 Core AI Engineering Features
+## 🌟 Key Features
 
-### 1. Hierarchical Markdown Chunking & Context Re-assembly
-Vietnamese legal documents have strict structures: Chapter (Chương) -> Section (Mục) -> Article (Điều) -> Clause (Khoản) -> Item (Điểm).
+### 1. Structure-Aware Legal Chunking
+Vietnamese laws follow a fixed hierarchy — Chương (chapter) → Mục (section) → Điều (article) → Khoản (clause) → Điểm (item) — so chunks are cut along that hierarchy instead of by a fixed length.
 
-* **Hierarchical Segmentation:** A custom [legal_chunker.py](ai/util/legal_chunker.py) state machine parses 33 Markdown legal documents into **Parent Chunks** (Articles - "Điều"), **Child Chunks** (Clauses - "Khoản") and **Appendix** chunks — 5,023 chunks in total (835 parent · 3,937 child · 245 appendix · 6 unstructured). Text is Unicode NFC-normalized, and headings written as `# Điều`, `- Điều`, `**Điều**` are all recognized.
-* **Embedding-aware Sizing:** The embedding model only reads 256 tokens, so any clause longer than 1,000 characters is split into ~800-character parts with overlap. Only 1.1% of indexed chunks exceed the model limit.
-* **Metadata Context Injection:** Each child chunk is prefixed with its parent article title before embedding, so the vector "knows" which vehicle type the clause belongs to:
+* **What gets indexed:** [legal_chunker.py](ai/util/legal_chunker.py) walks through each of the 33 Markdown documents line by line and emits one **parent** per article, one **child** per clause, plus separate chunks for appendices: 5,023 chunks in total (835 parents · 3,937 children · 245 appendix · 6 unstructured). Before parsing, text is normalized to Unicode NFC, and article headings are detected in every form found in the source files (`Điều 5.`, `# Điều 5`, `- Điều 5`, `**Điều 5**`).
+* **Sized for the embedding model:** the model reads at most 256 tokens, so clauses over 1,000 characters are broken into ~800-character pieces that overlap slightly. After this, only 1.1% of the indexed chunks are longer than the model can read.
+* **Every child carries its article title:** the title is written in front of the clause text before embedding. Clauses rarely repeat the vehicle type, so without the title a "motorbike" clause and a "car" clause with the same wording would look identical to the search engine:
   ```text
   [Điều 7: Xử phạt, trừ điểm giấy phép lái của người điều khiển xe mô tô, xe gắn máy, ...] 7. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: ...
   ```
-* **Context Re-assembly at Answer Time:** Search runs on small child chunks, but the agents receive the **complete clause** (all parts of a split clause are stitched back together), the **article title**, and the article's **supplementary clauses** (license-point deductions, license suspension). This lets the system answer "how many points are deducted?" even when only the fine clause was retrieved.
+* **Small chunks for searching, full context for answering:** retrieval works on the small pieces, but before a document reaches an agent the clause is rebuilt in full from its pieces, labeled with its article title, and accompanied by the article's extra clauses on license-point deductions and license suspension. That is how a question like "how many points do I lose?" gets answered even when search only hit the fine clause.
 
 ```
 Nghị định 168/2024/NĐ-CP (Markdown)
- └── [Parent] Điều 7: Xử phạt, trừ điểm ... xe mô tô, xe gắn máy
-      ├── [Child] Khoản 7 (Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng ...)
-      │    └── [Title-prefixed chunk] -> Embedded into Qdrant
-      ├── [Child] Khoản 2, phần 1/3 ... phần 3/3    (long clause split for the 256-token limit)
-      └── [Child] Khoản 13 (trừ điểm giấy phép lái xe ...) -> auto-attached as supplementary context
+ └── Parent: Điều 7 — penalties for motorbike riders
+      ├── Child: Khoản 7 "Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng ..."   → title-prefixed → Qdrant
+      ├── Child: Khoản 2, phần 1/3 · 2/3 · 3/3                             → stitched back into one clause at answer time
+      └── Child: Khoản 13 (license-point deductions)                       → attached automatically as supplementary context
 ```
 
-### 2. Hybrid Retrieval Pipeline
-Combines multiple retrieval strategies to maximize relevance and coverage:
-* **Legal Query Rewriting:** Everyday wording is rewritten into legal terminology before searching (e.g. *"vượt đèn đỏ"* -> *"không chấp hành hiệu lệnh của đèn tín hiệu giao thông"*, *"xe máy"* -> *"xe mô tô, xe gắn máy"*). On a 12-question evaluation set this raised reranked hit@5 from 9/12 to **12/12** and MRR from 0.67 to **0.88**.
-* **Dense Vector Search:** [Qdrant](https://qdrant.tech/) with the Vietnamese embedding model `huyydangg/DEk21_hcmute_embedding` (768-dim, cosine). Both chunks and queries are word-segmented with `pyvi`, as the PhoBERT-based model expects.
-* **Lexical Keyword Search:** BM25 over lower-cased, punctuation-stripped text with word bigrams, to catch exact legal terms that pure semantic search misses.
-* **Hybrid Fusion:** [hybrid_retrieval.py](ai/rag/hybrid_retrieval.py) takes the top 30 candidates from each branch and merges them with **Reciprocal Rank Fusion** (k = 60) — no score normalization needed.
-* **Cross-Encoder Reranking:** The top 30 fused candidates are re-scored by [Cohere Rerank API](https://cohere.com/) (`rerank-v3.5`) and the top 5 are kept. If reranking fails, the pipeline falls back to the RRF order instead of returning nothing.
-* **Adaptive Retrieval Thresholding:** If the best reranked score falls below a single configurable threshold (`SCORE_THRESHOLD = 0.4`), the system triggers the web search fallback.
+### 2. Multi-Stage Hybrid Search
+A query goes through four stages before any agent sees a document:
+* **Rewrite into legal language.** Users write *"vượt đèn đỏ"*; the law says *"không chấp hành hiệu lệnh của đèn tín hiệu giao thông"*. Users write *"xe máy"*; the law says *"xe mô tô, xe gắn máy"*. An LLM rewrites each question first — on a 12-question test set this lifted hit@5 after reranking from 9/12 to **12/12** and MRR from 0.67 to **0.88**.
+* **Search two ways at once.** A semantic search in [Qdrant](https://qdrant.tech/) (Vietnamese model `huyydangg/DEk21_hcmute_embedding`, 768 dimensions, cosine, with `pyvi` word segmentation on both chunks and queries) runs alongside a BM25 keyword search (lower-cased, punctuation removed, word bigrams) that catches exact legal terms. Each returns its top 30.
+* **Merge by rank.** [hybrid_retrieval.py](ai/rag/hybrid_retrieval.py) combines the two lists with Reciprocal Rank Fusion (k = 60), which only looks at positions, so the very different BM25 and cosine scores never need to be put on the same scale.
+* **Rerank and cut.** The 30 best merged candidates are scored by [Cohere Rerank](https://cohere.com/) `rerank-v3.5` and the top 5 are kept. If Cohere is unavailable, the RRF order is used as-is rather than returning nothing.
 
-### 3. Model Context Protocol (MCP) Integration
-Decouples external operations into standalone **MCP Servers** (MCP SDK 2.x, Streamable HTTP transport at `/mcp`):
-* **MCP Retrieval Server:** Wraps the [Tavily](https://tavily.com/) search API. One `basic` search per fallback (1 credit) restricted to trusted domains (`vbpl.vn`, `chinhphu.vn`, `thuvienphapluat.vn`, `luatvietnam.vn`), using Tavily's pre-extracted content snippets — no separate page scraping. The API key lives only in the server's environment, never in a URL.
-* **MCP Rerank Server:** Leverages Cohere Rerank API (`rerank-v3.5`) to reorder web results before they reach the agents.
-* **Graceful Degradation:** Missing keys, exhausted credits, rate limits or a stopped MCP server simply skip the web step — the answer is still produced from the local knowledge base.
+A single setting, `SCORE_THRESHOLD = 0.4`, decides when the local results are too weak and the web should be consulted.
 
-### 4. Intelligent Query Decomposition & Smart Web Fallback
-* **Query Decomposition:** When a compound query is processed (e.g., *"Xe máy chở 3 và vượt đèn đỏ bị phạt bao nhiêu?"*), the Orchestrator splits it into discrete sub-queries (sub-query 1: motorbike carrying 3 people; sub-query 2: motorbike running a red light), keeping the user's own wording. Follow-ups such as *"Còn ô tô thì sao?"* are resolved into standalone questions using the conversation memory.
-* **Concurrent Retrieval:** The Knowledge node rewrites and searches all sub-queries **concurrently**; one failing sub-query does not break the others. Results are merged by a custom reducer that keeps the top-K documents **per sub-query** and de-duplicates them.
-* **Score Gatekeeper:** If the post-rerank score of a sub-query drops below `0.4`, the Web Fallback server is called. Web documents are tagged `origin="web"` with their source URL, so agents prefer the local law corpus and the final answer states clearly what came from the web.
+### 3. Tools as MCP Microservices
+External services are not called from inside the agent code; each one sits behind its own **MCP server** (MCP SDK 2.x, Streamable HTTP at `/mcp`) that the AI service talks to over the network:
+* **`mcp-retrieval` — web search via [Tavily](https://tavily.com/).** One `basic` search per fallback (1 credit), limited to trusted legal sites (`vbpl.vn`, `chinhphu.vn`, `thuvienphapluat.vn`, `luatvietnam.vn`). Tavily already returns a relevant excerpt of each page, so nothing has to be scraped. The API key exists only in this server's environment and never appears in a URL.
+* **`mcp-rerank` — Cohere `rerank-v3.5`**, used to order web results before they are handed to the agents.
+* **Failing safely:** no key, no credits left, a 429, or a server that is down — in every case the web step is skipped and the answer is built from the local corpus.
 
-### 5. Self-Correction & Quality Control (Validator Gate)
-A dedicated **Validator Node** performs **zero-latency, code-based quality checks** (no LLM calls) on agent outputs before synthesis.
+### 4. Compound Questions & Web Fallback
+* **One question, several answers.** *"Xe máy chở 3 và vượt đèn đỏ bị phạt bao nhiêu?"* contains two violations. The orchestrator turns it into two sub-questions (carrying 3 people; running a red light) without paraphrasing the user's words, and it uses the conversation memory to turn follow-ups like *"Còn ô tô thì sao?"* into complete questions.
+* **Sub-questions run side by side.** The knowledge node rewrites and searches all sub-questions at the same time; if one fails, the others still return. A custom state reducer then keeps the best K documents **for each** sub-question and drops duplicates.
+* **The web only when needed.** A sub-question goes to the web only if its best reranked score is under `0.4`. Pages found there are marked `origin="web"` with their URL, agents are told to trust the local legal texts first, and whenever a web page was used the final answer ends with a code-generated note that some information came from the web and may be outdated.
 
-**Validation Strategy:**
-* **Intent-Specific Checks:**
-  - **BEHAVIOR_ANALYSIS:** At least one finding per question; every "violation" verdict must cite a legal basis and numbered source documents `[n]`, and every cited `[n]` must actually exist.
-  - **PENALTY_LOOKUP:** Each penalty needs a legal basis and a valid source `[n]`, `fine_min ≤ fine_max`, and the amount must appear **verbatim in the cited source text** (`amount_verified`) — a hallucinated amount is rejected even if it looks plausible. No penalty at all is only accepted with an `unresolved_reason`.
-  - **ADMIN_PROCEDURE:** Requires required documents **or** steps (a "what documents do I need?" question has no steps and is still valid), a legal basis, and only existing source references.
+### 5. Validator: Checking Answers Against the Law
+Before anything is written for the user, a **Validator node** inspects the agents' structured outputs with plain Python — no LLM call, so it adds no cost and almost no delay.
 
-* **Targeted Retries:**
-  - Only the agents that failed are re-run (in parallel), each receiving the validator's feedback for its own output.
-  - Each failure increments `retry_count`; after `AGENT_MAX_RETRIES` (default 1, to protect free-tier LLM quotas) the graph proceeds to the **Synthesizer**, which appends a code-generated warning instead of blocking indefinitely.
+**What it checks:**
+* **Behavior analysis** — there is at least one finding; each "violation" verdict names its legal basis and its numbered sources `[n]`; no `[n]` points to a document that was never retrieved.
+* **Penalty lookup** — each penalty has a legal basis and a valid source; `fine_min` is not greater than `fine_max`; and the amount is found **word for word in the cited legal text** (`amount_verified`). A made-up figure fails here no matter how believable it is. An empty result is accepted only with an `unresolved_reason`.
+* **Administrative procedure** — the answer lists required documents **or** steps (a "which papers do I need?" question legitimately has no steps), cites a legal basis, and references only real sources.
 
-### 6. Streaming, Memory & Production Hardening
-* **Per-request Token Streaming:** Tokens come from `graph.astream(stream_mode=["updates", "messages", "values"])` filtered to the synthesizer node — no global queue, so concurrent users never get mixed output. The UI also receives a `step` event as each agent finishes.
-* **Conversation Memory:** Redis keeps the last messages of each session verbatim and summarizes older turns with an LLM; if Redis is down, answers still work (without context).
-* **Gateway Guarantees:** The question and the answer are stored in PostgreSQL in **one transaction, only after the AI finished** — no orphaned questions. JWT access/refresh tokens with rotation, bcrypt password hashing, per-user and per-IP rate limiting in Redis, and real client IPs taken from Nginx-overwritten `X-Forwarded-For` headers.
-* **LLM Router with Fallbacks:** Each agent role picks its model from configuration; on 429/503/timeouts the router falls through a chain of free-tier Gemini models (`gemini-3.5-flash-lite` -> `gemini-3.1-flash-lite` -> ... -> `gemini-2.5-flash`).
+**What happens on failure:**
+* Only the agents that failed are sent back — in parallel — each with the validator's comments about its own output.
+* `retry_count` caps the loop at `AGENT_MAX_RETRIES` (1 by default, to save free-tier LLM calls). When retries run out, the synthesizer still answers, and a warning generated by code — not by the LLM — is appended.
+
+### 6. Streaming, Memory & Hardening
+* **Tokens stream per request.** The API reads `graph.astream(stream_mode=["updates", "messages", "values"])` and forwards only the synthesizer's tokens. Nothing is shared between requests, so two users asking at once can never see each other's text. A `step` event is also sent each time an agent finishes, which the UI shows as progress.
+* **Short-term memory in Redis.** Recent messages of each session are kept as-is and older ones are condensed into a summary by an LLM. If Redis goes down, the bot keeps answering, just without context.
+* **A gateway that keeps data consistent.** The question and its answer are written to PostgreSQL together, in one transaction, and only once the AI has finished — a failed request leaves no half-saved conversation. Around it: JWT access/refresh tokens with rotation, bcrypt-hashed passwords, rate limits per user and per IP in Redis, and client IPs read from an `X-Forwarded-For` header that Nginx overwrites so it cannot be spoofed.
+* **Model fallback chain.** Each agent role reads its model from configuration; when a model returns 429/503 or times out, the router moves on to the next free-tier Gemini model (`gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` → … → `gemini-2.5-flash`).
 
 ---
 
