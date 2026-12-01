@@ -8,6 +8,7 @@
 ---
 
 ## 📷 Demo
+[Video](https://drive.google.com/drive/folders/16xznyrsq15UynQ8DHCAiwqnO5CmvvU7L?usp=sharing)
 
 ### Login Screen
 ![Login](img/Login%20Screen.png)
