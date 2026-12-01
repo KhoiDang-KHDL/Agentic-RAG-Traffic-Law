@@ -1,6 +1,5 @@
 # 🚦 Agentic RAG Traffic Law Assistant (Vietnam)
 
-[![CI](https://github.com/KhoiDang-KHDL/Agentic-RAG-Traffic-Law/actions/workflows/ci.yml/badge.svg)](https://github.com/KhoiDang-KHDL/Agentic-RAG-Traffic-Law/actions/workflows/ci.yml)
 
 **An End-to-End Agentic AI system engineered to decompose and resolve complex, compound traffic law queries in Vietnam. Built with LangGraph for parallel multi-agent orchestration, Model Context Protocol (MCP) for modular tool serving, a hybrid search + web fallback retrieval pipeline, and a code-based validator that verifies every fine amount against the source law before answering.**
 
