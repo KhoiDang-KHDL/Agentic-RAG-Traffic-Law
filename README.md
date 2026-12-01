@@ -8,7 +8,8 @@
 ---
 
 ## 📷 Demo
-[Video](https://drive.google.com/drive/folders/16xznyrsq15UynQ8DHCAiwqnO5CmvvU7L?usp=sharing)
+[Video](https://drive.google.com/drive/folders/1fKrYag3wiczpAImzDpVlsN0uA_jdtEwO?usp=drive_link)
+
 
 ### Login Screen
 ![Login](img/Login%20Screen.png)
