@@ -1,0 +1,4 @@
+*
+!ai/
+ai/**/__pycache__
+ai/**/*.pyc
