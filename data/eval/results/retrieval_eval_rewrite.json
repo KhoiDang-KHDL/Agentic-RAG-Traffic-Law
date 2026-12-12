@@ -1,0 +1,8424 @@
+{
+ "n": 150,
+ "methods": [
+  "bm25",
+  "vector",
+  "rrf",
+  "rerank"
+ ],
+ "rerank_failed": 0,
+ "report": {
+  "article": {
+   "all": {
+    "bm25": {
+     "R@1": 0.5933333333333334,
+     "R@5": 0.8,
+     "R@10": 0.8666666666666667,
+     "MRR": 0.6874867724867725
+    },
+    "vector": {
+     "R@1": 0.5933333333333334,
+     "R@5": 0.86,
+     "R@10": 0.8933333333333333,
+     "MRR": 0.7034523809523809
+    },
+    "rrf": {
+     "R@1": 0.6133333333333333,
+     "R@5": 0.8666666666666667,
+     "R@10": 0.92,
+     "MRR": 0.7265978835978836
+    },
+    "rerank": {
+     "R@1": 0.6466666666666666,
+     "R@5": 0.9,
+     "R@10": 0.9466666666666667,
+     "MRR": 0.7564444444444445
+    }
+   },
+   "luật": {
+    "bm25": {
+     "R@1": 0.5783132530120482,
+     "R@5": 0.7469879518072289,
+     "R@10": 0.8433734939759037,
+     "MRR": 0.6658395486708739
+    },
+    "vector": {
+     "R@1": 0.5903614457831325,
+     "R@5": 0.8433734939759037,
+     "R@10": 0.8795180722891566,
+     "MRR": 0.6942914515203672
+    },
+    "rrf": {
+     "R@1": 0.6265060240963856,
+     "R@5": 0.8192771084337349,
+     "R@10": 0.9036144578313253,
+     "MRR": 0.7187511952572193
+    },
+    "rerank": {
+     "R@1": 0.5903614457831325,
+     "R@5": 0.8674698795180723,
+     "R@10": 0.9397590361445783,
+     "MRR": 0.7139558232931726
+    }
+   },
+   "đời thường": {
+    "bm25": {
+     "R@1": 0.6119402985074627,
+     "R@5": 0.8656716417910447,
+     "R@10": 0.8955223880597015,
+     "MRR": 0.7143034825870647
+    },
+    "vector": {
+     "R@1": 0.5970149253731343,
+     "R@5": 0.8805970149253731,
+     "R@10": 0.9104477611940298,
+     "MRR": 0.7148009950248756
+    },
+    "rrf": {
+     "R@1": 0.5970149253731343,
+     "R@5": 0.9253731343283582,
+     "R@10": 0.9402985074626866,
+     "MRR": 0.7363184079601991
+    },
+    "rerank": {
+     "R@1": 0.7164179104477612,
+     "R@5": 0.9402985074626866,
+     "R@10": 0.9552238805970149,
+     "MRR": 0.8090796019900498
+    }
+   }
+  },
+  "chunk": {
+   "all": {
+    "bm25": {
+     "R@1": 0.49333333333333335,
+     "R@5": 0.72,
+     "R@10": 0.8,
+     "MRR": 0.59210582010582
+    },
+    "vector": {
+     "R@1": 0.49333333333333335,
+     "R@5": 0.7933333333333333,
+     "R@10": 0.8466666666666667,
+     "MRR": 0.617478835978836
+    },
+    "rrf": {
+     "R@1": 0.52,
+     "R@5": 0.8133333333333334,
+     "R@10": 0.8866666666666667,
+     "MRR": 0.650521164021164
+    },
+    "rerank": {
+     "R@1": 0.5733333333333334,
+     "R@5": 0.8533333333333334,
+     "R@10": 0.9266666666666666,
+     "MRR": 0.6934523809523809
+    }
+   },
+   "luật": {
+    "bm25": {
+     "R@1": 0.4578313253012048,
+     "R@5": 0.6867469879518072,
+     "R@10": 0.7831325301204819,
+     "MRR": 0.5636307133295085
+    },
+    "vector": {
+     "R@1": 0.4939759036144578,
+     "R@5": 0.7710843373493976,
+     "R@10": 0.8192771084337349,
+     "MRR": 0.6076783323771275
+    },
+    "rrf": {
+     "R@1": 0.5180722891566265,
+     "R@5": 0.7590361445783133,
+     "R@10": 0.8433734939759037,
+     "MRR": 0.6336249760948556
+    },
+    "rerank": {
+     "R@1": 0.5180722891566265,
+     "R@5": 0.8313253012048193,
+     "R@10": 0.9036144578313253,
+     "MRR": 0.6444779116465863
+    }
+   },
+   "đời thường": {
+    "bm25": {
+     "R@1": 0.5373134328358209,
+     "R@5": 0.7611940298507462,
+     "R@10": 0.8208955223880597,
+     "MRR": 0.6273809523809524
+    },
+    "vector": {
+     "R@1": 0.4925373134328358,
+     "R@5": 0.8208955223880597,
+     "R@10": 0.8805970149253731,
+     "MRR": 0.6296197583511016
+    },
+    "rrf": {
+     "R@1": 0.5223880597014925,
+     "R@5": 0.8805970149253731,
+     "R@10": 0.9402985074626866,
+     "MRR": 0.6714522624970386
+    },
+    "rerank": {
+     "R@1": 0.6417910447761194,
+     "R@5": 0.8805970149253731,
+     "R@10": 0.9552238805970149,
+     "MRR": 0.7541222459132907
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "q001",
+   "style": "luật",
+   "question": "Cơ quan quản lý kết quả kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ có trách nhiệm thông báo kết quả cho cơ quan quản lý giấy phép lái xe không",
+   "original": "Sau khi kiểm tra kiến thức pháp luật an toàn giao thông, cơ quan kiểm tra có phải thông báo kết quả cho cơ quan quản lý giấy phép lái xe không?",
+   "gold": "174888_p008_c07",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174888_p008_c07",
+     "174888_p011_c02",
+     "170620_p079_c02",
+     "174888_p008_c02",
+     "174888_p006_c01"
+    ],
+    "vector": [
+     "174888_p008_c07",
+     "174888_p008_c05",
+     "174888_p008_c02",
+     "174888_p008_c04",
+     "174888_p008_c01"
+    ],
+    "rrf": [
+     "174888_p008_c07",
+     "174888_p008_c02",
+     "174888_p008_c05",
+     "174888_p008_c01",
+     "174888_p008_c06"
+    ],
+    "rerank": [
+     "174888_p008_c07",
+     "174888_p011_c02",
+     "174888_p008_c05",
+     "174888_p008_c04",
+     "174888_p008_c02"
+    ]
+   }
+  },
+  {
+   "id": "q002",
+   "style": "đời thường",
+   "question": "Điều kiện và các trường hợp xe ô tô tải được phép chở người trên thùng xe",
+   "original": "Những trường hợp nào ô tô tải được phép chở người trên thùng xe?",
+   "gold": "170620_p028_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p028_c01",
+     "170620_p028_c02",
+     "173920_p021_c02",
+     "173920_p020_c02",
+     "173920_p006_c21"
+    ],
+    "vector": [
+     "170620_p028_c01",
+     "170620_p028_c02",
+     "170620_p029_c03",
+     "170620_p052_c04",
+     "170620_p049_c01"
+    ],
+    "rrf": [
+     "170620_p028_c01",
+     "170620_p028_c02",
+     "173920_p021_c02",
+     "170620_p052_c04",
+     "173920_p021_c03"
+    ],
+    "rerank": [
+     "170620_p028_c01",
+     "170620_p028_c02",
+     "170620_p035_c02",
+     "170620_p052_c04",
+     "179198_p017_c03"
+    ]
+   }
+  },
+  {
+   "id": "q003",
+   "style": "luật",
+   "question": "Người điều khiển phương tiện mang biển số nước ngoài tham gia giao thông trên lãnh thổ Việt Nam phải mang theo những giấy tờ gì theo quy định pháp luật",
+   "original": "Người nước ngoài khi lái xe mang biển số nước ngoài tại Việt Nam cần đem theo những loại giấy tờ gì?",
+   "gold": "174961_p034_c03",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 4
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p037_c06",
+     "174961_p034_c02",
+     "174961_p032_c05",
+     "174961_p034_c03",
+     "174961_p035_c02"
+    ],
+    "vector": [
+     "174961_p034_c03",
+     "174961_p032_c05",
+     "174961_p032_c04",
+     "174961_p032_c03",
+     "174961_p034_c01"
+    ],
+    "rrf": [
+     "174961_p034_c03",
+     "174961_p032_c05",
+     "174961_p032_c03",
+     "174961_p034_c01",
+     "173920_p037_c01"
+    ],
+    "rerank": [
+     "174961_p034_c03",
+     "174961_p032_c05",
+     "170620_p056_c01",
+     "174961_p032_c04",
+     "170620_p056_c02"
+    ]
+   }
+  },
+  {
+   "id": "q004",
+   "style": "đời thường",
+   "question": "Quy tắc xếp hàng hóa trên phương tiện giao thông đường bộ đối với xe ô tô",
+   "original": "Khi chở đồ đạc trên xe ô tô, công ty vận tải phải tuân thủ quy định gì về phương tiện?",
+   "gold": "179198_p013_c01",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 7
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 5
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p077_c03",
+     "179198_p013_c05",
+     "179198_p013_c06",
+     "179198_p016_c06",
+     "179198_p017_c03"
+    ],
+    "vector": [
+     "179198_p013_c02",
+     "179198_p013_c05",
+     "179198_p013_c01",
+     "179198_p017_c03",
+     "179198_p013_c04"
+    ],
+    "rrf": [
+     "179198_p013_c05",
+     "179198_p017_c03",
+     "179198_p013_c04",
+     "179198_p013_c02",
+     "179198_p013_c06"
+    ],
+    "rerank": [
+     "179198_p013_c02",
+     "179198_p017_c03",
+     "170620_p049_c01",
+     "179198_p013_c03",
+     "179198_p013_c01"
+    ]
+   }
+  },
+  {
+   "id": "q005",
+   "style": "luật",
+   "question": "Hành lang an toàn đường bộ được quy định như thế nào",
+   "original": "Hành lang an toàn đường bộ được hiểu là gì?",
+   "gold": "172475_p002_c06",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 8,
+     "chunk": 8
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p015_c05",
+     "173895_p011_c05",
+     "172475_p015_c04",
+     "173895_p011_c06",
+     "173895_p011_c08"
+    ],
+    "vector": [
+     "172475_p015_c02",
+     "173895_p011_c01",
+     "172475_p002_c06",
+     "172475_p015_c01",
+     "172475_p015_c04"
+    ],
+    "rrf": [
+     "172475_p015_c04",
+     "173895_p011_c06",
+     "173895_p011_c05",
+     "173895_p011_c08",
+     "172475_p015_c03"
+    ],
+    "rerank": [
+     "172475_p015_c05",
+     "172475_p015_c01",
+     "172475_p016_c02",
+     "173895_p011_c05",
+     "173895_p011_c01"
+    ]
+   }
+  },
+  {
+   "id": "q006",
+   "style": "đời thường",
+   "question": "Xử lý vi phạm đối với trường hợp giấy phép lái xe dưới hình thức dữ liệu điện tử bị tước quyền sử dụng",
+   "original": "Khi bằng lái bị tước mà ở dạng điện tử thì cơ quan chức năng xử lý ra sao?",
+   "gold": "173920_p005_c08",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 5,
+     "chunk": 8
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 7
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p005_c08",
+     "174932_p023_c03",
+     "173920_p005_c02",
+     "169924_p001_c12",
+     "173920_p005_c07"
+    ],
+    "vector": [
+     "173920_p018_c07",
+     "173920_p018_c09",
+     "175618_p003_c03",
+     "173920_p018_c14",
+     "173920_p005_c07"
+    ],
+    "rrf": [
+     "174932_p023_c03",
+     "173920_p005_c08",
+     "173920_p005_c07",
+     "175618_p003_c03",
+     "173920_p018_c07"
+    ],
+    "rerank": [
+     "174932_p023_c03",
+     "169924_p001_c12",
+     "175618_p025_c02",
+     "173920_p005_c02",
+     "173920_p005_c07"
+    ]
+   }
+  },
+  {
+   "id": "q007",
+   "style": "luật",
+   "question": "Trách nhiệm bảo vệ dữ liệu cá nhân của chủ phương tiện của đơn vị quản lý thu phí đường bộ",
+   "original": "Đơn vị quản lý thu phí có trách nhiệm bảo vệ dữ liệu cá nhân của chủ xe như thế nào?",
+   "gold": "172771_p035_c07",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 7,
+     "chunk": 7
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p035_c07",
+     "172771_p034_c05",
+     "172771_p031_c05",
+     "172771_p032_c09",
+     "172771_p004_c03"
+    ],
+    "vector": [
+     "172771_p031_c05",
+     "172771_p032_c07",
+     "172772_p012_c10",
+     "172771_p025_c02",
+     "172771_p027_c02"
+    ],
+    "rrf": [
+     "172771_p031_c05",
+     "172772_p012_c10",
+     "172771_p034_c05",
+     "172771_p027_c02",
+     "172771_p032_c07"
+    ],
+    "rerank": [
+     "172771_p031_c05",
+     "172771_p035_c07",
+     "172771_p027_c02",
+     "172772_p012_c10",
+     "172771_p032_c09"
+    ]
+   }
+  },
+  {
+   "id": "q008",
+   "style": "luật",
+   "question": "Trình tự, thủ tục giải quyết hồ sơ chấp thuận chủ trương đầu tư hoặc thỏa thuận mặt bằng tổng thể trung tâm sát hạch lái xe loại 1 của Sở Giao thông vận tải quy định như thế nào",
+   "original": "Sở Giao thông vận tải xử lý và trả kết quả hồ sơ bố trí mặt bằng tổng thể trung tâm sát hạch lái xe loại 1 như thế nào?",
+   "gold": "173738_p026_c06",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 8
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173738_p057_c02",
+     "173738_p026_c02",
+     "173738_p026_c05",
+     "173738_p026_c01",
+     "173738_p028_c01"
+    ],
+    "vector": [
+     "173738_p026_c06",
+     "173738_p026_c03",
+     "173738_p028_c01",
+     "173738_p028_c02",
+     "173738_p026_c02"
+    ],
+    "rrf": [
+     "173738_p026_c02",
+     "173738_p028_c01",
+     "173738_p026_c06",
+     "173738_p026_c03",
+     "173738_p026_c01"
+    ],
+    "rerank": [
+     "173738_p026_c02",
+     "173738_p026_c05",
+     "173738_p026_c06",
+     "173738_p026_c03",
+     "173738_p028_c01"
+    ]
+   }
+  },
+  {
+   "id": "q009",
+   "style": "đời thường",
+   "question": "Cơ quan nào có thẩm quyền thu lệ phí đăng ký, cấp biển số xe đối với xe mô tô, xe ô tô",
+   "original": "Cơ quan nào có trách nhiệm thu lệ phí khi người dân đi đăng ký và cấp biển số xe máy, ô tô?",
+   "gold": "111475_p005_c01",
+   "ranks": {
+    "bm25": {
+     "article": 8,
+     "chunk": 8
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "169924_p002_c15",
+     "111475_p004_c06",
+     "186156_p001_c01",
+     "173738_p024_c09",
+     "170620_p037_c01"
+    ],
+    "vector": [
+     "111475_p005_c02",
+     "111475_p005_c01",
+     "169924_p002_c10",
+     "111475_p004_c04",
+     "111475_p004_c05"
+    ],
+    "rrf": [
+     "169924_p002_c15",
+     "111475_p005_c01",
+     "111475_p005_c02",
+     "111475_p004_c06",
+     "111475_p004_c05"
+    ],
+    "rerank": [
+     "111475_p005_c01",
+     "111475_p004_c05",
+     "111475_p005_c02",
+     "169924_p002_c15",
+     "170620_p039_c09"
+    ]
+   }
+  },
+  {
+   "id": "q010",
+   "style": "luật",
+   "question": "thu hồi chứng chỉ thẩm tra viên an toàn giao thông đường bộ trong trường hợp nào",
+   "original": "Chứng chỉ thẩm tra viên an toàn giao thông đường bộ bị thu hồi trong những trường hợp cụ thể nào?",
+   "gold": "173895_p042_c02",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p041_c01",
+     "173895_p042_c02",
+     "173895_p045_c01",
+     "173895_p042_c03",
+     "173895_p042_c01"
+    ],
+    "vector": [
+     "173895_p042_c02",
+     "173895_p042_c03",
+     "173895_p042_c01",
+     "173895_p041_c01",
+     "173895_p045_c04"
+    ],
+    "rrf": [
+     "173895_p042_c02",
+     "173895_p041_c01",
+     "173895_p042_c03",
+     "173895_p042_c01",
+     "173895_p045_c01"
+    ],
+    "rerank": [
+     "173895_p042_c02",
+     "173895_p041_c01",
+     "173895_p042_c01",
+     "173895_p042_c03",
+     "173895_p041_c04"
+    ]
+   }
+  },
+  {
+   "id": "q011",
+   "style": "đời thường",
+   "question": "hình thức xử phạt bổ sung đình chỉ hoạt động có thời hạn đối với hành vi vi phạm quy định về thi công công trình đường bộ",
+   "original": "Công trình đang thi công vi phạm quy định ngoài bị phạt tiền thì bị đình chỉ hoạt động bao nhiêu ngày?",
+   "gold": "185666_p006_c09",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 10
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "185666_p006_c09",
+     "173920_p003_c02",
+     "173920_p050_c04",
+     "185666_p001_c04",
+     "185666_p021_c05"
+    ],
+    "vector": [
+     "185666_p006_c06",
+     "185666_p006_c08",
+     "185666_p006_c04",
+     "185666_p006_c02",
+     "185666_p006_c03"
+    ],
+    "rrf": [
+     "185666_p006_c09",
+     "185666_p006_c04",
+     "185666_p006_c05",
+     "185666_p006_c08",
+     "173920_p003_c02"
+    ],
+    "rerank": [
+     "185666_p006_c09",
+     "173920_p003_c02",
+     "185666_p006_c02",
+     "185666_p006_c04",
+     "185666_p001_c04"
+    ]
+   }
+  },
+  {
+   "id": "q012",
+   "style": "luật",
+   "question": "quy định về vị trí xây dựng và phân loại bến xe, bãi đỗ xe trên đường bộ",
+   "original": "Quy định về vị trí xây dựng và các loại bến xe, bãi đỗ xe trên đường bộ như thế nào?",
+   "gold": "172475_p039_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p039_c01",
+     "172475_p039_c06",
+     "172475_p039_c02",
+     "172475_p039_c03",
+     "172475_p067_c03"
+    ],
+    "vector": [
+     "172475_p039_c01",
+     "172475_p039_c03",
+     "172475_p039_c02",
+     "172475_p072_c07",
+     "172475_p039_c06"
+    ],
+    "rrf": [
+     "172475_p039_c01",
+     "172475_p039_c03",
+     "172475_p039_c02",
+     "172475_p039_c06",
+     "172475_p067_c03"
+    ],
+    "rerank": [
+     "172475_p039_c01",
+     "172475_p039_c03",
+     "172475_p039_c05",
+     "172475_p039_c02",
+     "172475_p039_c06"
+    ]
+   }
+  },
+  {
+   "id": "q013",
+   "style": "đời thường",
+   "question": "nhiệm vụ của Cảnh sát giao thông khi thực hiện tuần tra, kiểm soát, bảo đảm trật tự, an toàn giao thông đường bộ",
+   "original": "Cảnh sát giao thông khi làm nhiệm vụ điều khiển giao thông có những nhiệm vụ cụ thể gì?",
+   "gold": "174890_p005_c01",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p007_c02",
+     "170620_p065_c04",
+     "170620_p065_c07",
+     "163057_p034_c02",
+     "163057_p007_c06"
+    ],
+    "vector": [
+     "163057_p007_c05",
+     "163057_p033_c03",
+     "163057_p007_c02",
+     "170620_p065_c04",
+     "163057_p033_c01"
+    ],
+    "rrf": [
+     "163057_p007_c02",
+     "170620_p065_c04",
+     "163057_p033_c03",
+     "163057_p007_c06",
+     "163057_p033_c04"
+    ],
+    "rerank": [
+     "170620_p065_c04",
+     "163057_p007_c06",
+     "163057_p033_c01",
+     "174932_p030_c01",
+     "163057_p007_c02"
+    ]
+   }
+  },
+  {
+   "id": "q014",
+   "style": "đời thường",
+   "question": "Xử phạt vi phạm hành chính đối với hành vi đặt, để, đổ vật liệu, phế thải, chất thải trái phép hoặc dựng lều quán, công trình tạm thời trái phép trong phạm vi đất dành cho đường bộ",
+   "original": "Hành vi tự ý đổ vật liệu hoặc dựng lều quán trái phép trong hành lang an toàn đường bộ bị phạt tiền bao nhiêu?",
+   "gold": "185666_p003_c05",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 3
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p009_c20",
+     "173920_p017_c03",
+     "185666_p003_c05",
+     "185666_p003_c04",
+     "185666_p003_c03"
+    ],
+    "vector": [
+     "185666_p003_c05",
+     "185666_p003_c03",
+     "185666_p003_c04",
+     "173920_p012_c07",
+     "173920_p012_c03"
+    ],
+    "rrf": [
+     "185666_p003_c05",
+     "185666_p003_c03",
+     "185666_p003_c04",
+     "170620_p009_c20",
+     "185666_p003_c07"
+    ],
+    "rerank": [
+     "185666_p003_c05",
+     "185666_p003_c04",
+     "173920_p017_c03",
+     "185666_p003_c03",
+     "173920_p012_c12"
+    ]
+   }
+  },
+  {
+   "id": "q015",
+   "style": "đời thường",
+   "question": "Giấy phép thẩm tra viên an toàn giao thông đường bộ có thời hạn sử dụng bao lâu và do cơ quan nào cấp",
+   "original": "Giấy phép thẩm tra viên an toàn giao thông đường bộ có thời hạn sử dụng bao lâu và do cơ quan nào cấp?",
+   "gold": "173895_p039_c01",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 3
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p041_c01",
+     "173895_p043_c02",
+     "173895_p039_c01",
+     "173895_p040_c01",
+     "173895_p041_c05"
+    ],
+    "vector": [
+     "173895_p040_c05",
+     "173895_p039_c01",
+     "173895_p040_c04",
+     "173895_p041_c04",
+     "173895_p039_c04"
+    ],
+    "rrf": [
+     "173895_p039_c01",
+     "173895_p040_c05",
+     "173895_p040_c01",
+     "173895_p041_c01",
+     "173895_p041_c05"
+    ],
+    "rerank": [
+     "173895_p039_c01",
+     "173895_p039_c02",
+     "173895_p040_c05",
+     "173895_p041_c04",
+     "173895_p039_c04"
+    ]
+   }
+  },
+  {
+   "id": "q016",
+   "style": "luật",
+   "question": "Trưởng Công an cấp xã có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và hình thức xử phạt quy định như thế nào",
+   "original": "Trưởng Công an cấp xã có thẩm quyền xử phạt tiền tối đa là bao nhiêu và được áp dụng những hình thức xử phạt nào?",
+   "gold": "185666_p016_c04",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 8,
+     "chunk": 8
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p052_c01",
+     "173920_p046_c01",
+     "173920_p041_c01",
+     "173920_p045_c01",
+     "173920_p001_c01"
+    ],
+    "vector": [
+     "173920_p041_c06",
+     "185666_p014_c05",
+     "185666_p016_c04",
+     "173920_p043_c04",
+     "173920_p043_c03"
+    ],
+    "rrf": [
+     "173920_p041_c06",
+     "173920_p041_c01",
+     "173920_p041_c03",
+     "174890_p005_c04",
+     "173920_p052_c01"
+    ],
+    "rerank": [
+     "173920_p041_c06",
+     "185666_p014_c05",
+     "173920_p003_c01",
+     "173920_p001_c01",
+     "173920_p003_c02"
+    ]
+   }
+  },
+  {
+   "id": "q017",
+   "style": "đời thường",
+   "question": "Thủ tục đổi giấy phép lái xe do Bộ Quốc phòng cấp sang giấy phép lái xe phân hạng thấp hơn",
+   "original": "Muốn chuyển bằng lái xe quân sự sang hạng thấp hơn thì phải làm sao?",
+   "gold": "175618_p022_c08",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "175618_p022_c08",
+     "175618_p022_c01",
+     "175618_p022_c09",
+     "175618_p022_c04",
+     "175618_p021_c09"
+    ],
+    "vector": [
+     "175618_p022_c08",
+     "170620_p089_c06",
+     "175618_p022_c04",
+     "175618_p022_c01",
+     "175618_p022_c07"
+    ],
+    "rrf": [
+     "175618_p022_c08",
+     "175618_p022_c01",
+     "175618_p022_c04",
+     "175618_p022_c07",
+     "175618_p023_c08"
+    ],
+    "rerank": [
+     "175618_p022_c08",
+     "175618_p022_c01",
+     "175618_p022_c03",
+     "175618_p022_c02",
+     "170620_p089_c06"
+    ]
+   }
+  },
+  {
+   "id": "q018",
+   "style": "luật",
+   "question": "thời gian thực hiện hướng dẫn kỹ năng điều khiển xe mô tô, xe gắn máy an toàn cho học sinh cấp trung học phổ thông",
+   "original": "Thời gian hướng dẫn kỹ năng lái xe máy an toàn cho học sinh THPT được quy định như thế nào?",
+   "gold": "174961_p005_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174961_p005_c02",
+     "174961_p005_c03",
+     "174961_p006_c02",
+     "174961_p006_c04",
+     "170620_p006_c02"
+    ],
+    "vector": [
+     "174961_p005_c03",
+     "174961_p005_c02",
+     "174961_p006_c02",
+     "174961_p006_c03",
+     "174961_p006_c04"
+    ],
+    "rrf": [
+     "174961_p005_c02",
+     "174961_p005_c03",
+     "174961_p006_c02",
+     "174961_p006_c04",
+     "174961_p006_c03"
+    ],
+    "rerank": [
+     "174961_p006_c04",
+     "174961_p005_c01",
+     "174961_p005_c03",
+     "174961_p005_c02",
+     "174961_p006_c02"
+    ]
+   }
+  },
+  {
+   "id": "q019",
+   "style": "đời thường",
+   "question": "Trách nhiệm của Sở Xây dựng trong việc quản lý tải trọng và khổ giới hạn đường bộ theo quy định của pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Sở Xây dựng có trách nhiệm gì về việc quản lý tải trọng và khổ giới hạn đường bộ?",
+   "gold": "179198_p027_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p027_c01",
+     "172475_p027_c03",
+     "174961_p007_c01",
+     "170620_p052_c05",
+     "174961_p015_c02"
+    ],
+    "vector": [
+     "179198_p027_c01",
+     "179198_p027_c03",
+     "179198_p027_c02",
+     "151447_p012_c03",
+     "179198_p026_c01"
+    ],
+    "rrf": [
+     "179198_p027_c01",
+     "172475_p027_c03",
+     "179198_p026_c01",
+     "170620_p052_c05",
+     "179198_p036_c02"
+    ],
+    "rerank": [
+     "179198_p027_c01",
+     "172475_p027_c03",
+     "170620_p052_c05",
+     "179198_p026_c01",
+     "179198_p036_c02"
+    ]
+   }
+  },
+  {
+   "id": "q020",
+   "style": "luật",
+   "question": "Cơ quan, đơn vị nào được xác định là cơ quan quản lý đường bộ trực tiếp đối với công trình cầu đường bộ theo quy định của pháp luật về quản lý, bảo trì kết cấu hạ tầng giao thông đường bộ?",
+   "original": "Những cơ quan và đơn vị nào được xác định là cơ quan trực tiếp quản lý cầu?",
+   "gold": "166909_p003_c16",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p035_c02",
+     "173895_p009_c03",
+     "172772_p012_c01",
+     "172772_p007_c01",
+     "170620_p079_c01"
+    ],
+    "vector": [
+     "151447_p002_c03",
+     "172475_p002_c08",
+     "172475_p002_c07",
+     "166909_p003_c16",
+     "172475_p037_c07"
+    ],
+    "rrf": [
+     "173895_p009_c03",
+     "172772_p012_c01",
+     "172772_p007_c01",
+     "172475_p037_c04",
+     "172475_p037_c05"
+    ],
+    "rerank": [
+     "166909_p003_c16",
+     "172772_p012_c01",
+     "173895_p009_c03",
+     "172772_p007_c01",
+     "173895_p020_c08"
+    ]
+   }
+  },
+  {
+   "id": "q021",
+   "style": "đời thường",
+   "question": "Tiêu chuẩn về nghiệp vụ đối với người thực hiện nhiệm vụ vận hành trạm kiểm tra tải trọng xe lưu động là gì?",
+   "original": "Người làm nhiệm vụ vận hành trạm cân xe lưu động cần đáp ứng tiêu chuẩn gì về nghiệp vụ?",
+   "gold": "151447_p007_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "151447_p007_c02",
+     "151447_p007_c01",
+     "151447_p008_c01",
+     "151447_p002_c02",
+     "151447_p005_c02"
+    ],
+    "vector": [
+     "151447_p008_c01",
+     "151447_p008_c02",
+     "151447_p007_c02",
+     "151447_p006_c02",
+     "151447_p005_c02"
+    ],
+    "rrf": [
+     "151447_p007_c02",
+     "151447_p008_c01",
+     "151447_p008_c02",
+     "151447_p006_c02",
+     "151447_p005_c02"
+    ],
+    "rerank": [
+     "151447_p007_c02",
+     "151447_p008_c01",
+     "151447_p008_c02",
+     "151447_p002_c02",
+     "151447_p005_c02"
+    ]
+   }
+  },
+  {
+   "id": "q022",
+   "style": "luật",
+   "question": "Mức xử phạt vi phạm hành chính đối với người điều khiển xe đạp thực hiện hành vi buông cả hai tay khi đang điều khiển xe hoặc không chấp hành hiệu lệnh của đèn tín hiệu giao thông",
+   "original": "Người đi xe đạp thả hai tay hoặc vượt đèn đỏ bị phạt tiền bao nhiêu?",
+   "gold": "173920_p009_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p009_c04",
+     "173920_p008_c15",
+     "173920_p007_c19",
+     "173920_p007_c13",
+     "173920_p010_c01"
+    ],
+    "vector": [
+     "173920_p009_c04",
+     "173920_p009_c01",
+     "173920_p009_c06",
+     "173920_p009_c05",
+     "173920_p009_c02"
+    ],
+    "rrf": [
+     "173920_p009_c04",
+     "173920_p009_c01",
+     "173920_p009_c06",
+     "173920_p007_c19",
+     "173920_p009_c05"
+    ],
+    "rerank": [
+     "173920_p009_c04",
+     "173920_p009_c01",
+     "173920_p007_c19",
+     "173920_p008_c01",
+     "173920_p007_c13"
+    ]
+   }
+  },
+  {
+   "id": "q023",
+   "style": "luật",
+   "question": "Quy trình phục hồi điểm giấy phép lái xe sau khi bị trừ hết điểm theo quy định của Luật Trật tự, an toàn giao thông đường bộ 2024.",
+   "original": "Quy trình thủ tục để được phục hồi đủ điểm giấy phép lái xe sau khi đã bị trừ hết điểm diễn ra như thế nào?",
+   "gold": "173920_p051_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p051_c02",
+     "173920_p051_c04",
+     "174888_p001_c01",
+     "170620_p058_c03",
+     "174932_p023_c12"
+    ],
+    "vector": [
+     "173920_p051_c04",
+     "173920_p051_c02",
+     "173920_p051_c03",
+     "173920_p051_c05",
+     "173920_p051_c06"
+    ],
+    "rrf": [
+     "173920_p051_c02",
+     "173920_p051_c04",
+     "173920_p051_c01",
+     "174932_p023_c12",
+     "174888_p001_c01"
+    ],
+    "rerank": [
+     "173920_p051_c04",
+     "173920_p051_c02",
+     "170620_p058_c03",
+     "174932_p023_c12",
+     "174888_p001_c01"
+    ]
+   }
+  },
+  {
+   "id": "q024",
+   "style": "luật",
+   "question": "Biện pháp khắc phục hậu quả đối với hành vi đổ rơm rạ hoặc vật liệu trái phép trên đường bộ theo quy định pháp luật là gì?",
+   "original": "Người vi phạm đổ trộm rơm rạ hoặc vật liệu trên đường bộ phải chịu biện pháp khắc phục hậu quả như thế nào theo quy định pháp luật?",
+   "gold": "173920_p047_c18",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p045_c01",
+     "173920_p003_c03",
+     "173920_p031_c04",
+     "173920_p001_c01",
+     "185666_p020_c02"
+    ],
+    "vector": [
+     "185666_p007_c03",
+     "185666_p003_c03",
+     "185666_p003_c05",
+     "185666_p007_c05",
+     "173920_p017_c02"
+    ],
+    "rrf": [
+     "170620_p009_c20",
+     "173920_p003_c03",
+     "185666_p001_c05",
+     "173895_p020_c05",
+     "173920_p012_c17"
+    ],
+    "rerank": [
+     "185666_p001_c05",
+     "173920_p003_c03",
+     "185666_p003_c08",
+     "185666_p020_c02",
+     "173920_p001_c01"
+    ]
+   }
+  },
+  {
+   "id": "q025",
+   "style": "luật",
+   "question": "Các đối tượng được xét đổi giấy phép lái xe nước ngoài sang giấy phép lái xe tương ứng của Việt Nam theo quy định pháp luật hiện hành",
+   "original": "Những đối tượng nào sở hữu giấy phép lái xe nước ngoài được xét đổi sang giấy phép lái xe tương ứng của Việt Nam?",
+   "gold": "175618_p024_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "175618_p024_c01",
+     "175618_p018_c07",
+     "175618_p024_c08",
+     "175618_p024_c03",
+     "175618_p030_c04"
+    ],
+    "vector": [
+     "175618_p024_c01",
+     "175618_p024_c02",
+     "175618_p024_c03",
+     "175618_p024_c08",
+     "175618_p021_c01"
+    ],
+    "rrf": [
+     "175618_p024_c01",
+     "175618_p024_c08",
+     "175618_p024_c03",
+     "175618_p024_c02",
+     "175618_p018_c07"
+    ],
+    "rerank": [
+     "175618_p024_c01",
+     "175618_p018_c07",
+     "175618_p024_c03",
+     "175618_p021_c01",
+     "175618_p024_c08"
+    ]
+   }
+  },
+  {
+   "id": "q026",
+   "style": "luật",
+   "question": "Nguyên tắc hoạt động giao thông đường bộ",
+   "original": "Nguyên tắc chung trong hoạt động phát triển và quản lý đường bộ là gì?",
+   "gold": "172475_p003_c02",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p085_c04",
+     "172475_p003_c04",
+     "170620_p003_c06",
+     "144830_p002_c02",
+     "174890_p003_c03"
+    ],
+    "vector": [
+     "172475_p003_c03",
+     "172475_p003_c01",
+     "172475_p003_c02",
+     "172475_p003_c04",
+     "170620_p003_c02"
+    ],
+    "rrf": [
+     "172475_p003_c04",
+     "172475_p003_c01",
+     "174890_p003_c03",
+     "172475_p003_c02",
+     "172475_p003_c03"
+    ],
+    "rerank": [
+     "172475_p003_c01",
+     "172475_p003_c02",
+     "170620_p003_c06",
+     "170620_p085_c04",
+     "172475_p003_c04"
+    ]
+   }
+  },
+  {
+   "id": "q027",
+   "style": "luật",
+   "question": "các thông tin được lưu trữ trong cơ sở dữ liệu về đào tạo, sát hạch, cấp giấy phép lái xe",
+   "original": "Những thông tin nào về đào tạo và cấp giấy phép lái xe được lưu trữ trong cơ sở dữ liệu hệ thống?",
+   "gold": "174961_p011_c08",
+   "ranks": {
+    "bm25": {
+     "article": 4,
+     "chunk": 4
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174961_p012_c02",
+     "174961_p010_c05",
+     "175618_p031_c02",
+     "174961_p011_c08",
+     "175618_p032_c03"
+    ],
+    "vector": [
+     "174961_p011_c08",
+     "175618_p017_c02",
+     "179201_p029_c03",
+     "179201_p030_c08",
+     "179201_p030_c05"
+    ],
+    "rrf": [
+     "174961_p011_c08",
+     "175618_p030_c02",
+     "175618_p032_c04",
+     "179201_p025_c05",
+     "175618_p030_c05"
+    ],
+    "rerank": [
+     "174961_p011_c08",
+     "175618_p030_c05",
+     "175618_p030_c02",
+     "174961_p012_c02",
+     "175618_p003_c08"
+    ]
+   }
+  },
+  {
+   "id": "q028",
+   "style": "đời thường",
+   "question": "thời hạn cấp giấy phép lái xe quốc tế và cơ quan có thẩm quyền cấp giấy phép lái xe quốc tế",
+   "original": "Xin giấy phép lái xe quốc tế mất bao lâu mới được nhận và lấy ở đâu?",
+   "gold": "175618_p028_c07",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 4,
+     "chunk": 6
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p057_c12",
+     "175618_p028_c08",
+     "173920_p005_c01",
+     "175618_p024_c02",
+     "170620_p057_c10"
+    ],
+    "vector": [
+     "175618_p028_c07",
+     "170620_p057_c12",
+     "175618_p028_c04",
+     "175618_p028_c03",
+     "175618_p019_c01"
+    ],
+    "rrf": [
+     "170620_p057_c12",
+     "170620_p057_c13",
+     "175618_p024_c02",
+     "175618_p028_c04",
+     "175618_p028_c08"
+    ],
+    "rerank": [
+     "170620_p057_c12",
+     "175618_p028_c03",
+     "175618_p028_c07",
+     "175618_p028_c06",
+     "175618_p024_c06"
+    ]
+   }
+  },
+  {
+   "id": "q029",
+   "style": "đời thường",
+   "question": "xe ô tô có tải trọng trục xe vượt quá giá trị ghi trên biển báo hiệu cấm",
+   "original": "Cầu có gắn biển báo cấm tải trọng trục thì những loại xe nào bị cấm qua?",
+   "gold": "166909_p006_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "166909_p006_c02",
+     "179198_p049_c03",
+     "166909_p006_c01",
+     "173920_p034_c04",
+     "179198_p049_c04"
+    ],
+    "vector": [
+     "166909_p006_c02",
+     "173920_p006_c06",
+     "173920_p034_c02",
+     "173920_p034_c04",
+     "173920_p006_c23"
+    ],
+    "rrf": [
+     "166909_p006_c02",
+     "173920_p034_c04",
+     "173920_p034_c02",
+     "173920_p034_c05",
+     "166909_p008_c04"
+    ],
+    "rerank": [
+     "166909_p006_c02",
+     "166909_p006_c01",
+     "179198_p049_c03",
+     "173920_p034_c04",
+     "173920_p034_c05"
+    ]
+   }
+  },
+  {
+   "id": "q030",
+   "style": "luật",
+   "question": "Trách nhiệm bố trí cán bộ trực tại Trung tâm điều hành của đơn vị Cảnh sát giao thông quản lý Hệ thống giám sát",
+   "original": "Đơn vị Cảnh sát giao thông quản lý Hệ thống giám sát có trách nhiệm bố trí cán bộ trực tại Trung tâm điều hành như thế nào?",
+   "gold": "163057_p009_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p009_c02",
+     "174932_p005_c03",
+     "175618_p036_c01",
+     "175618_p035_c04",
+     "170620_p075_c04"
+    ],
+    "vector": [
+     "174890_p013_c04",
+     "163057_p009_c02",
+     "174890_p013_c03",
+     "174890_p013_c01",
+     "174932_p005_c03"
+    ],
+    "rrf": [
+     "163057_p009_c02",
+     "174932_p005_c03",
+     "174890_p024_c01",
+     "174890_p013_c03",
+     "174890_p014_c01"
+    ],
+    "rerank": [
+     "163057_p009_c02",
+     "174932_p005_c03",
+     "174890_p014_c01",
+     "175618_p035_c04",
+     "170620_p071_c02"
+    ]
+   }
+  },
+  {
+   "id": "q031",
+   "style": "luật",
+   "question": "hành vi không niêm yết công khai thủ tục của cơ sở thử nghiệm và chứng nhận xe cơ giới bị xử phạt vi phạm hành chính như thế nào",
+   "original": "Cơ sở thử nghiệm và chứng nhận xe cơ giới không niêm yết công khai thủ tục thì bị xử lý ra sao?",
+   "gold": "173920_p040_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p040_c03",
+     "170620_p041_c02",
+     "173920_p040_c05",
+     "185666_p020_c16",
+     "163057_p027_c02"
+    ],
+    "vector": [
+     "173920_p040_c03",
+     "166844_p002_c03",
+     "173920_p040_c05",
+     "166844_p002_c01",
+     "166844_p003_c02"
+    ],
+    "rrf": [
+     "173920_p040_c03",
+     "173920_p040_c05",
+     "173920_p040_c04",
+     "173920_p040_c02",
+     "170620_p041_c02"
+    ],
+    "rerank": [
+     "173920_p040_c03",
+     "173920_p040_c05",
+     "173920_p040_c01",
+     "173920_p040_c04",
+     "173920_p040_c02"
+    ]
+   }
+  },
+  {
+   "id": "q032",
+   "style": "luật",
+   "question": "Điều kiện về giấy phép đối với việc lắp đặt và sử dụng thiết bị phát tín hiệu của xe được quyền ưu tiên",
+   "original": "Việc lắp đặt và sử dụng thiết bị phát tín hiệu của xe ưu tiên cần tuân thủ điều kiện gì về giấy phép?",
+   "gold": "174961_p017_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 5,
+     "chunk": 5
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174961_p017_c03",
+     "170620_p027_c06",
+     "174961_p024_c02",
+     "174961_p001_c04",
+     "174961_p024_c01"
+    ],
+    "vector": [
+     "174961_p022_c01",
+     "174961_p037_c01",
+     "174961_p022_c03",
+     "174961_p001_c04",
+     "174961_p017_c03"
+    ],
+    "rrf": [
+     "174961_p017_c03",
+     "174961_p001_c04",
+     "174961_p022_c03",
+     "174961_p022_c01",
+     "174961_p020_c02"
+    ],
+    "rerank": [
+     "174961_p017_c03",
+     "174961_p022_c03",
+     "170620_p027_c06",
+     "174961_p022_c02",
+     "174961_p020_c01"
+    ]
+   }
+  },
+  {
+   "id": "q033",
+   "style": "đời thường",
+   "question": "quy định về tín hiệu khi xin vượt xe và việc sử dụng đèn báo hiệu khi xin vượt xe trong khu vực đô thị và khu đông dân cư vào ban đêm",
+   "original": "Lái xe muốn vượt phương tiện khác thì phải phát hiệu bằng cách nào và trong đô thị ban đêm quy định ra sao?",
+   "gold": "170620_p014_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p014_c05",
+     "170620_p014_c03",
+     "173068_p003_c01",
+     "170620_p021_c02",
+     "170620_p014_c04"
+    ],
+    "vector": [
+     "170620_p014_c05",
+     "170620_p014_c04",
+     "170620_p014_c03",
+     "170620_p021_c01",
+     "170620_p014_c06"
+    ],
+    "rrf": [
+     "170620_p014_c05",
+     "170620_p014_c03",
+     "170620_p014_c04",
+     "170620_p014_c06",
+     "170620_p014_c02"
+    ],
+    "rerank": [
+     "170620_p014_c05",
+     "170620_p014_c04",
+     "170620_p014_c01",
+     "170620_p021_c02",
+     "170620_p020_c02"
+    ]
+   }
+  },
+  {
+   "id": "q034",
+   "style": "luật",
+   "question": "Các hình thức xử phạt bổ sung trong lĩnh vực giao thông đường bộ bao gồm những biện pháp nào",
+   "original": "Các hình thức xử phạt bổ sung trong lĩnh vực giao thông gồm những biện pháp nào?",
+   "gold": "185666_p001_c04",
+   "ranks": {
+    "bm25": {
+     "article": 6,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 8,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 8,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p052_c01",
+     "173920_p003_c01",
+     "173920_p003_c02",
+     "173920_p001_c01",
+     "173920_p003_c03"
+    ],
+    "vector": [
+     "173920_p003_c03",
+     "173920_p003_c02",
+     "173920_p003_c01",
+     "173920_p052_c01",
+     "185666_p025_c02"
+    ],
+    "rrf": [
+     "173920_p052_c01",
+     "173920_p003_c01",
+     "173920_p003_c02",
+     "173920_p003_c03",
+     "173920_p001_c01"
+    ],
+    "rerank": [
+     "173920_p003_c02",
+     "173920_p003_c01",
+     "173920_p001_c01",
+     "173920_p003_c03",
+     "173920_p026_c18"
+    ]
+   }
+  },
+  {
+   "id": "q035",
+   "style": "đời thường",
+   "question": "hành khách đi xe ô tô thực hiện hành vi đe dọa hoặc đánh người trên xe ô tô bị xử phạt vi phạm hành chính như thế nào",
+   "original": "Hành khách đi xe ô tô có hành vi đe dọa hoặc đánh người trên xe thì bị phạt thế nào?",
+   "gold": "173920_p033_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p033_c03",
+     "173920_p020_c11",
+     "173920_p020_c14",
+     "173920_p020_c02",
+     "173920_p020_c15"
+    ],
+    "vector": [
+     "173920_p033_c03",
+     "173920_p033_c01",
+     "173920_p033_c02",
+     "173920_p020_c06",
+     "173920_p033_c04"
+    ],
+    "rrf": [
+     "173920_p033_c03",
+     "173920_p020_c11",
+     "173920_p020_c02",
+     "173920_p033_c04",
+     "173920_p020_c14"
+    ],
+    "rerank": [
+     "173920_p033_c03",
+     "173920_p020_c11",
+     "173920_p033_c02",
+     "173920_p033_c01",
+     "173920_p020_c01"
+    ]
+   }
+  },
+  {
+   "id": "q036",
+   "style": "luật",
+   "question": "Yêu cầu đối với việc dừng và kiểm soát phương tiện giao thông đường bộ của Cảnh sát giao thông",
+   "original": "Việc dừng và kiểm soát phương tiện giao thông của cảnh sát phải đảm bảo các yêu cầu cơ bản nào?",
+   "gold": "163057_p016_c03",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 7
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p012_c02",
+     "163057_p016_c03",
+     "163057_p008_c01",
+     "174932_p013_c02",
+     "163057_p017_c02"
+    ],
+    "vector": [
+     "163057_p016_c01",
+     "174932_p013_c04",
+     "163057_p017_c04",
+     "170620_p066_c01",
+     "174932_p013_c02"
+    ],
+    "rrf": [
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "163057_p016_c01",
+     "174932_p013_c04",
+     "163057_p017_c04"
+    ],
+    "rerank": [
+     "174932_p012_c02",
+     "163057_p016_c04",
+     "163057_p016_c03",
+     "163057_p008_c01",
+     "163057_p016_c01"
+    ]
+   }
+  },
+  {
+   "id": "q037",
+   "style": "đời thường",
+   "question": "Cơ quan nào tiếp nhận thông báo phương án tổ chức đào tạo lái xe mô tô hạng A1 của cơ sở đào tạo",
+   "original": "Trước khi tổ chức dạy bằng lái mô tô hạng A1, cơ sở đào tạo cần gửi thông báo phương án hoạt động đến cơ quan nào?",
+   "gold": "179201_p030_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179201_p030_c02",
+     "179201_p005_c06",
+     "179201_p009_c05",
+     "179201_p015_c01",
+     "170620_p060_c08"
+    ],
+    "vector": [
+     "179201_p005_c06",
+     "179201_p030_c02",
+     "179201_p004_c01",
+     "179201_p005_c07",
+     "179201_p005_c05"
+    ],
+    "rrf": [
+     "179201_p030_c02",
+     "179201_p005_c06",
+     "179201_p005_c05",
+     "179201_p004_c01",
+     "179201_p005_c07"
+    ],
+    "rerank": [
+     "179201_p030_c02",
+     "179201_p005_c06",
+     "179201_p005_c07",
+     "179201_p029_c01",
+     "179201_p029_c04"
+    ]
+   }
+  },
+  {
+   "id": "q038",
+   "style": "luật",
+   "question": "Các vị trí trên đường bộ phải lắp đặt gương cầu lồi để người lái xe quan sát được các phương tiện ngược chiều",
+   "original": "Vị trí nào trên đường bộ phải được lắp đặt gương cầu lồi để người lái xe quan sát phương tiện ngược chiều?",
+   "gold": "172475_p024_c06",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p024_c06",
+     "172475_p023_c02",
+     "172475_p023_c03",
+     "172475_p024_c10",
+     "174890_p013_c06"
+    ],
+    "vector": [
+     "172475_p024_c06",
+     "172475_p023_c03",
+     "172475_p023_c05",
+     "170620_p011_c09",
+     "166909_p008_c01"
+    ],
+    "rrf": [
+     "172475_p024_c06",
+     "172475_p023_c03",
+     "172475_p023_c02",
+     "172475_p023_c05",
+     "172475_p024_c10"
+    ],
+    "rerank": [
+     "172475_p024_c06",
+     "172475_p024_c05",
+     "172475_p024_c10",
+     "172475_p023_c02",
+     "170620_p018_c04"
+    ]
+   }
+  },
+  {
+   "id": "q039",
+   "style": "luật",
+   "question": "Hệ thống thông tin quản lý đào tạo lái xe phải lưu trữ những thông tin cơ bản nào về xe tập lái",
+   "original": "Hệ thống thông tin quản lý đào tạo lái xe phải lưu trữ những thông tin cơ bản nào về xe tập lái?",
+   "gold": "179201_p025_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 8
+    },
+    "vector": {
+     "article": 1,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 7
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 5
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179201_p025_c05",
+     "179201_p025_c07",
+     "179201_p003_c07",
+     "179201_p030_c09",
+     "179201_p030_c05"
+    ],
+    "vector": [
+     "179201_p025_c10",
+     "179201_p025_c08",
+     "179201_p025_c03",
+     "179201_p025_c05",
+     "179201_p003_c07"
+    ],
+    "rrf": [
+     "179201_p025_c05",
+     "179201_p025_c10",
+     "179201_p003_c07",
+     "179201_p025_c08",
+     "179201_p025_c07"
+    ],
+    "rerank": [
+     "179201_p025_c02",
+     "179201_p025_c10",
+     "179201_p025_c08",
+     "179201_p025_c05",
+     "179201_p025_c04"
+    ]
+   }
+  },
+  {
+   "id": "q040",
+   "style": "đời thường",
+   "question": "Cơ quan nào phối hợp tổ chức tập huấn về quy trình sử dụng thiết bị trạm kiểm tra tải trọng xe cho các đơn vị",
+   "original": "Cơ quan nào phối hợp tổ chức tập huấn về quy trình sử dụng thiết bị trạm kiểm tra tải trọng xe cho các đơn vị?",
+   "gold": "151447_p013_c04",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "151447_p012_c04",
+     "151447_p013_c04",
+     "151447_p012_c01",
+     "151447_p008_c02",
+     "174890_p024_c01"
+    ],
+    "vector": [
+     "151447_p013_c04",
+     "151447_p008_c02",
+     "151447_p012_c04",
+     "151447_p013_c02",
+     "151447_p003_c03"
+    ],
+    "rrf": [
+     "151447_p013_c04",
+     "151447_p012_c04",
+     "151447_p008_c02",
+     "151447_p012_c01",
+     "151447_p013_c02"
+    ],
+    "rerank": [
+     "151447_p013_c04",
+     "151447_p012_c04",
+     "151447_p012_c01",
+     "151447_p012_c02",
+     "151447_p013_c03"
+    ]
+   }
+  },
+  {
+   "id": "q041",
+   "style": "luật",
+   "question": "Các khoản tiền thu đối với phương tiện tham gia giao thông trên đường cao tốc do Nhà nước đầu tư bao gồm những khoản nào theo quy định pháp luật về trật tự, an toàn giao thông đường bộ?",
+   "original": "Tiền sử dụng đường bộ thu đối với phương tiện trên tuyến đường cao tốc do Nhà nước đầu tư bao gồm những khoản nào?",
+   "gold": "172771_p003_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p003_c05",
+     "172475_p050_c01",
+     "172475_p042_c02",
+     "170620_p065_c07",
+     "170620_p065_c04"
+    ],
+    "vector": [
+     "172475_p050_c02",
+     "172475_p042_c02",
+     "172475_p042_c03",
+     "172771_p003_c05",
+     "172475_p050_c01"
+    ],
+    "rrf": [
+     "172771_p003_c05",
+     "172475_p042_c02",
+     "172475_p050_c01",
+     "172772_p009_c02",
+     "172475_p050_c02"
+    ],
+    "rerank": [
+     "170620_p004_c01",
+     "172771_p003_c05",
+     "172475_p042_c02",
+     "172475_p050_c01",
+     "172772_p001_c01"
+    ]
+   }
+  },
+  {
+   "id": "q042",
+   "style": "luật",
+   "question": "Quy định về xác định tốc độ thiết kế của đường bộ trong quá trình đầu tư xây dựng công trình đường bộ",
+   "original": "Tốc độ thiết kế của đường bộ được định nghĩa và xác định như thế nào trong quá trình đầu tư xây dựng?",
+   "gold": "173068_p005_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173068_p005_c01",
+     "172475_p026_c01",
+     "173068_p005_c03",
+     "172475_p029_c01",
+     "173068_p005_c02"
+    ],
+    "vector": [
+     "173068_p005_c01",
+     "172475_p026_c01",
+     "173068_p005_c02",
+     "173068_p005_c03",
+     "172475_p026_c02"
+    ],
+    "rrf": [
+     "173068_p005_c01",
+     "172475_p026_c01",
+     "173068_p005_c03",
+     "173068_p005_c02",
+     "173895_p023_c02"
+    ],
+    "rerank": [
+     "173068_p005_c01",
+     "172475_p026_c01",
+     "173068_p005_c02",
+     "173068_p005_c03",
+     "173068_p001_c01"
+    ]
+   }
+  },
+  {
+   "id": "q043",
+   "style": "luật",
+   "question": "mức phạt tiền đối với người điều khiển xe máy chuyên dùng gây tai nạn giao thông không dừng lại giữ nguyên hiện trường không cứu nạn cứu hộ",
+   "original": "Mức phạt tiền từ 14 đến 16 triệu đồng áp dụng cho người điều khiển xe máy chuyên dùng gây tai nạn giao thông trong trường hợp nào?",
+   "gold": "173920_p008_c17",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 3
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 3,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p008_c18",
+     "173920_p006_c24",
+     "173920_p008_c17",
+     "173920_p009_c06",
+     "173920_p007_c17"
+    ],
+    "vector": [
+     "173920_p008_c17",
+     "173920_p008_c11",
+     "173920_p008_c01",
+     "173920_p008_c18",
+     "173920_p008_c02"
+    ],
+    "rrf": [
+     "173920_p008_c17",
+     "173920_p008_c18",
+     "173920_p008_c11",
+     "173920_p008_c19",
+     "173920_p019_c02"
+    ],
+    "rerank": [
+     "173920_p009_c06",
+     "173920_p006_c24",
+     "173920_p008_c17",
+     "173920_p007_c11",
+     "173920_p007_c15"
+    ]
+   }
+  },
+  {
+   "id": "q044",
+   "style": "luật",
+   "question": "Quy định về việc người có giấy phép lái xe bị trừ hết điểm phải kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ được áp dụng trong trường hợp nào theo Luật Trật tự, an toàn giao thông đường bộ 2024?",
+   "original": "Quy định về kiểm tra kiến thức pháp luật đối với người có giấy phép lái xe bị trừ hết điểm áp dụng trong trường hợp nào?",
+   "gold": "174888_p001_c01",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174888_p003_c01",
+     "174888_p001_c01",
+     "173920_p051_c04",
+     "170620_p058_c03",
+     "174888_p005_c03"
+    ],
+    "vector": [
+     "174888_p001_c01",
+     "174888_p003_c01",
+     "174888_p005_c03",
+     "174888_p008_c07",
+     "170620_p058_c03"
+    ],
+    "rrf": [
+     "174888_p003_c01",
+     "174888_p001_c01",
+     "174888_p005_c03",
+     "170620_p058_c03",
+     "174888_p008_c07"
+    ],
+    "rerank": [
+     "170620_p058_c03",
+     "174888_p001_c01",
+     "173920_p051_c04",
+     "174888_p003_c01",
+     "174888_p006_c08"
+    ]
+   }
+  },
+  {
+   "id": "q045",
+   "style": "đời thường",
+   "question": "điều kiện cấp lại giấy chứng nhận giáo viên dạy thực hành lái xe đối với trường hợp không đạt kết quả kỳ kiểm tra",
+   "original": "Thầy cô dạy lái xe ô tô thực hành nếu trượt bài kiểm tra thì phải làm thế nào để được cấp lại chứng nhận?",
+   "gold": "173738_p012_c06",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 8,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 4,
+     "chunk": 5
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173738_p012_c06",
+     "173738_p014_c03",
+     "173738_p012_c05",
+     "173738_p045_c01",
+     "173738_p013_c01"
+    ],
+    "vector": [
+     "173738_p013_c01",
+     "173738_p013_c04",
+     "173738_p013_c02",
+     "173738_p013_c03",
+     "173738_p014_c02"
+    ],
+    "rrf": [
+     "173738_p013_c01",
+     "173738_p014_c03",
+     "173738_p013_c04",
+     "173738_p012_c05",
+     "173738_p012_c06"
+    ],
+    "rerank": [
+     "173738_p012_c06",
+     "173738_p012_c04",
+     "173738_p014_c01",
+     "173738_p013_c04",
+     "173738_p013_c01"
+    ]
+   }
+  },
+  {
+   "id": "q046",
+   "style": "luật",
+   "question": "người học lái xe các hạng B và C có những hình thức học phần lý thuyết nào theo quy định pháp luật",
+   "original": "Người học lái xe các hạng B và C có những hình thức học phần lý thuyết nào theo quy định pháp luật?",
+   "gold": "179201_p004_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179201_p004_c02",
+     "179201_p004_c01",
+     "179201_p011_c02",
+     "179201_p006_c10",
+     "179201_p006_c08"
+    ],
+    "vector": [
+     "173738_p004_c01",
+     "175618_p004_c01",
+     "179201_p004_c02",
+     "173738_p005_c01",
+     "179201_p006_c03"
+    ],
+    "rrf": [
+     "179201_p004_c02",
+     "173738_p004_c01",
+     "179201_p006_c10",
+     "175618_p004_c01",
+     "179201_p011_c02"
+    ],
+    "rerank": [
+     "179201_p004_c02",
+     "173738_p005_c01",
+     "179201_p004_c01",
+     "175618_p004_c01",
+     "179201_p006_c10"
+    ]
+   }
+  },
+  {
+   "id": "q047",
+   "style": "luật",
+   "question": "Người trực tiếp vận hành trạm kiểm tra tải trọng xe phải đáp ứng các tiêu chuẩn, điều kiện về chuyên môn, nghiệp vụ gì theo quy định của pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Nhân viên trực tiếp vận hành trạm cân xe tải cần phải đáp ứng các yêu cầu nghiệp vụ gì?",
+   "gold": "151447_p008_c02",
+   "ranks": {
+    "bm25": {
+     "article": 4,
+     "chunk": 4
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "151447_p005_c02",
+     "151447_p006_c02",
+     "151447_p007_c02",
+     "151447_p008_c02",
+     "151447_p011_c01"
+    ],
+    "vector": [
+     "151447_p008_c02",
+     "151447_p008_c01",
+     "151447_p006_c02",
+     "151447_p005_c02",
+     "151447_p007_c02"
+    ],
+    "rrf": [
+     "151447_p005_c02",
+     "151447_p008_c02",
+     "151447_p006_c02",
+     "151447_p008_c01",
+     "151447_p007_c02"
+    ],
+    "rerank": [
+     "151447_p007_c02",
+     "151447_p005_c02",
+     "151447_p006_c02",
+     "151447_p008_c02",
+     "151447_p008_c01"
+    ]
+   }
+  },
+  {
+   "id": "q048",
+   "style": "đời thường",
+   "question": "Các nguồn thông tin cung cấp dữ liệu về tình hình trật tự, an toàn giao thông đường bộ để người tham gia giao thông lựa chọn lộ trình và thời gian di chuyển phù hợp.",
+   "original": "Người đi đường có thể cập nhật thông tin giao thông từ đâu để chọn lộ trình và thời gian đi lại phù hợp?",
+   "gold": "174890_p010_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174890_p010_c03",
+     "174890_p017_c06",
+     "170620_p075_c02",
+     "173895_p034_c01",
+     "173895_p034_c02"
+    ],
+    "vector": [
+     "174961_p011_c19",
+     "174961_p012_c08",
+     "174961_p012_c09",
+     "174961_p012_c06",
+     "174961_p012_c01"
+    ],
+    "rrf": [
+     "174961_p013_c01",
+     "174961_p012_c05",
+     "174961_p014_c01",
+     "174890_p010_c03",
+     "174961_p011_c19"
+    ],
+    "rerank": [
+     "174890_p010_c03",
+     "174890_p017_c06",
+     "174961_p012_c01",
+     "174961_p013_c01",
+     "170620_p075_c02"
+    ]
+   }
+  },
+  {
+   "id": "q049",
+   "style": "luật",
+   "question": "Các đơn vị thuộc Bộ Công an quản lý phương tiện giao thông dự trữ quốc gia phải tuân thủ quy định về quản lý, sử dụng phương tiện giao thông đường bộ của lực lượng Công an nhân dân theo quy định của pháp luật.",
+   "original": "Những đơn vị nào thuộc Bộ Công an quản lý phương tiện giao thông dự trữ nhà nước phải tuân theo quy định áp dụng?",
+   "gold": "125142_p002_c02",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 3,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": 5,
+     "chunk": 5
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p070_c02",
+     "125142_p009_c49",
+     "170620_p070_c01",
+     "125142_p009_c04",
+     "125142_p001_c01"
+    ],
+    "vector": [
+     "125142_p007_c01",
+     "125142_p009_c49",
+     "125142_p002_c03",
+     "146222_p002_c02",
+     "163057_p034_c02"
+    ],
+    "rrf": [
+     "125142_p009_c49",
+     "174932_p031_c02",
+     "125142_p001_c01",
+     "125142_p002_c02",
+     "174932_p031_c01"
+    ],
+    "rerank": [
+     "170620_p070_c01",
+     "170620_p070_c02",
+     "125142_p009_c04",
+     "125142_p001_c01",
+     "125142_p002_c02"
+    ]
+   }
+  },
+  {
+   "id": "q050",
+   "style": "luật",
+   "question": "Đối tượng thuộc các bộ, ngành được tham gia bồi dưỡng nghiệp vụ phòng, chống khủng bố theo quy định của pháp luật về phòng, chống khủng bố.",
+   "original": "Những ai thuộc các bộ ngành nào được tham gia bồi dưỡng nghiệp vụ phòng chống khủng bố?",
+   "gold": "122401_p004_c02",
+   "ranks": {
+    "bm25": {
+     "article": 7,
+     "chunk": 7
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "122401_p005_c01",
+     "122401_p003_c02",
+     "122401_p010_c01",
+     "122401_p010_c02",
+     "122401_p009_c02"
+    ],
+    "vector": [
+     "122401_p004_c02",
+     "122401_p005_c02",
+     "122401_p005_c01",
+     "122401_p007_c02",
+     "122401_p010_c02"
+    ],
+    "rrf": [
+     "122401_p005_c01",
+     "122401_p004_c02",
+     "122401_p003_c02",
+     "122401_p010_c02",
+     "122401_p010_c01"
+    ],
+    "rerank": [
+     "122401_p005_c01",
+     "122401_p004_c02",
+     "122401_p003_c02",
+     "122401_p010_c01",
+     "122401_p010_c02"
+    ]
+   }
+  },
+  {
+   "id": "q051",
+   "style": "đời thường",
+   "question": "Trách nhiệm thông báo lý do khóa tài khoản thu phí điện tử đường bộ khi có yêu cầu của cơ quan có thẩm quyền theo quy định pháp luật về giao thông đường bộ.",
+   "original": "Khi tài khoản thu phí giao thông bị khóa theo yêu cầu cơ quan thẩm quyền thì ai sẽ thông báo lý do cho chủ xe?",
+   "gold": "172771_p013_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p013_c03",
+     "172771_p027_c01",
+     "172772_p012_c01",
+     "172772_p012_c10",
+     "174888_p008_c02"
+    ],
+    "vector": [
+     "172771_p013_c03",
+     "172771_p013_c02",
+     "172771_p013_c01",
+     "172772_p012_c10",
+     "172772_p012_c02"
+    ],
+    "rrf": [
+     "172771_p013_c03",
+     "172771_p013_c02",
+     "172772_p012_c10",
+     "172772_p012_c01",
+     "172772_p012_c06"
+    ],
+    "rerank": [
+     "172771_p013_c03",
+     "172771_p032_c05",
+     "172771_p013_c01",
+     "172772_p012_c10",
+     "172771_p027_c01"
+    ]
+   }
+  },
+  {
+   "id": "q052",
+   "style": "luật",
+   "question": "Thời hạn hoàn thành thống nhất phương án đầu tư trạm dừng nghỉ đối với các dự án đường cao tốc đầu tư theo phương thức đối tác công tư đang thực hiện trước ngày Luật Trật tự, an toàn giao thông đường bộ có hiệu lực.",
+   "original": "Các dự án đường cao tốc theo hình thức đối tác công tư chưa rõ quyền và nghĩa vụ trạm dừng nghỉ cần thống nhất phương án đầu tư trước thời điểm nào?",
+   "gold": "173895_p056_c03",
+   "ranks": {
+    "bm25": {
+     "article": 7,
+     "chunk": 7
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p051_c04",
+     "173895_p051_c05",
+     "173895_p051_c01",
+     "172475_p052_c02",
+     "172475_p048_c02"
+    ],
+    "vector": [
+     "173895_p056_c03",
+     "173895_p056_c02",
+     "172475_p052_c02",
+     "173895_p050_c01",
+     "173895_p050_c03"
+    ],
+    "rrf": [
+     "172475_p052_c02",
+     "173895_p056_c03",
+     "173895_p051_c05",
+     "173895_p051_c04",
+     "173895_p050_c01"
+    ],
+    "rerank": [
+     "173895_p056_c03",
+     "173895_p055_c03",
+     "173895_p056_c02",
+     "173895_p051_c01",
+     "172475_p052_c02"
+    ]
+   }
+  },
+  {
+   "id": "q053",
+   "style": "đời thường",
+   "question": "Trách nhiệm của đơn vị kinh doanh vận tải hành khách bằng xe ô tô đối với việc mua bảo hiểm trách nhiệm dân sự của chủ xe cơ giới và thực hiện chính sách miễn, giảm giá vé cho đối tượng chính sách xã hội theo quy định pháp luật.",
+   "original": "Nhà xe chở khách bằng ô tô có những trách nhiệm gì về việc mua bảo hiểm và giảm giá vé cho chính sách xã hội?",
+   "gold": "172475_p058_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p058_c02",
+     "172475_p058_c03",
+     "172475_p057_c01",
+     "185666_p010_c03",
+     "172475_p058_c01"
+    ],
+    "vector": [
+     "172475_p058_c02",
+     "172475_p058_c03",
+     "172475_p057_c01",
+     "172475_p058_c01",
+     "170620_p045_c02"
+    ],
+    "rrf": [
+     "172475_p058_c02",
+     "172475_p058_c03",
+     "172475_p057_c01",
+     "172475_p058_c01",
+     "185666_p010_c03"
+    ],
+    "rerank": [
+     "172475_p058_c02",
+     "172475_p057_c01",
+     "172475_p058_c03",
+     "172475_p058_c01",
+     "172475_p061_c02"
+    ]
+   }
+  },
+  {
+   "id": "q054",
+   "style": "đời thường",
+   "question": "Xử phạt vi phạm hành chính đối với người điều khiển xe ô tô điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông",
+   "original": "Tài xế ô tô chạy quá tốc độ gây tai nạn giao thông thì bị phạt tiền trong khoảng bao nhiêu?",
+   "gold": "173920_p006_c26",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p006_c26",
+     "173920_p008_c17",
+     "173920_p007_c17",
+     "173920_p007_c15",
+     "173920_p006_c30"
+    ],
+    "vector": [
+     "173920_p006_c22",
+     "173920_p006_c06",
+     "173920_p006_c26",
+     "173920_p006_c17",
+     "173920_p006_c29"
+    ],
+    "rrf": [
+     "173920_p006_c26",
+     "173920_p006_c22",
+     "173920_p006_c29",
+     "173920_p006_c06",
+     "173920_p006_c30"
+    ],
+    "rerank": [
+     "173920_p006_c26",
+     "173920_p008_c17",
+     "173920_p007_c17",
+     "173920_p006_c22",
+     "173920_p006_c06"
+    ]
+   }
+  },
+  {
+   "id": "q055",
+   "style": "luật",
+   "question": "Trình tự, thủ tục giải quyết vụ việc người điều khiển phương tiện tham gia giao thông đường bộ có hành vi chống người thi hành công vụ quy định như thế nào",
+   "original": "Cảnh sát giao thông giải quyết các vụ việc người lái xe dùng vũ lực chống người thi hành công vụ theo quy định nào?",
+   "gold": "174890_p022_c02",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 3
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 5,
+     "chunk": 5
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p073_c01",
+     "170620_p073_c02",
+     "174890_p022_c02",
+     "174890_p021_c04",
+     "170620_p069_c02"
+    ],
+    "vector": [
+     "174890_p021_c04",
+     "163057_p027_c03",
+     "174932_p023_c06",
+     "174890_p021_c03",
+     "174932_p019_c01"
+    ],
+    "rrf": [
+     "174890_p021_c04",
+     "170620_p073_c01",
+     "170620_p083_c04",
+     "170620_p073_c02",
+     "174890_p022_c02"
+    ],
+    "rerank": [
+     "170620_p073_c01",
+     "174890_p021_c04",
+     "170620_p073_c02",
+     "174890_p022_c02",
+     "170620_p069_c02"
+    ]
+   }
+  },
+  {
+   "id": "q056",
+   "style": "đời thường",
+   "question": "Cảnh sát giao thông kiểm tra khoang chở người phương tiện giao thông chở người trên 09 chỗ ngồi khi nào",
+   "original": "Khi kiểm tra xe chở khách từ chín chỗ trở lên, lực lượng chức năng có phải lên trực tiếp khoang chở người không?",
+   "gold": "174932_p014_c05",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p018_c06",
+     "174932_p014_c05",
+     "169924_p001_c05",
+     "146222_p001_c02",
+     "163057_p008_c01"
+    ],
+    "vector": [
+     "163057_p018_c06",
+     "174932_p014_c05",
+     "169924_p001_c05",
+     "173920_p020_c03",
+     "171712_p012_c07"
+    ],
+    "rrf": [
+     "163057_p018_c06",
+     "174932_p014_c05",
+     "169924_p001_c05",
+     "163057_p017_c03",
+     "170620_p066_c01"
+    ],
+    "rerank": [
+     "169924_p001_c05",
+     "174932_p014_c05",
+     "163057_p018_c06",
+     "163057_p008_c01",
+     "163057_p016_c01"
+    ]
+   }
+  },
+  {
+   "id": "q057",
+   "style": "đời thường",
+   "question": "Người lái xe ô tô vận tải hành khách khi xếp hàng hóa trên xe nếu có khoảng trống thì phải sử dụng các thiết bị chuyên dụng để chèn lót, chằng buộc nhằm cố định hàng hóa",
+   "original": "Lúc xếp hàng lên xe ô tô nếu có khoảng trống thì tài xế phải dùng dụng cụ gì để cố định?",
+   "gold": "179198_p019_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p019_c04",
+     "179198_p020_c03",
+     "179198_p003_c02",
+     "179198_p043_c01",
+     "179198_p043_c05"
+    ],
+    "vector": [
+     "179198_p019_c04",
+     "170620_p049_c01",
+     "172475_p063_c01",
+     "179198_p044_c08",
+     "179198_p017_c03"
+    ],
+    "rrf": [
+     "179198_p019_c04",
+     "179198_p013_c03",
+     "172475_p063_c01",
+     "179198_p044_c08",
+     "179198_p029_c01"
+    ],
+    "rerank": [
+     "179198_p019_c04",
+     "179198_p043_c01",
+     "179198_p020_c03",
+     "179198_p043_c05",
+     "179198_p013_c03"
+    ]
+   }
+  },
+  {
+   "id": "q058",
+   "style": "luật",
+   "question": "Cơ quan, tổ chức nước ngoài được cấp phép hoạt động tại Việt Nam có thuộc đối tượng áp dụng của Luật Trật tự, an toàn giao thông đường bộ không",
+   "original": "Những cơ quan, tổ chức nước ngoài được cấp phép hoạt động tại Việt Nam có thuộc đối tượng áp dụng của quy định không?",
+   "gold": "173920_p002_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 4
+    },
+    "vector": {
+     "article": 2,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 8
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p002_c01",
+     "174961_p002_c01",
+     "174932_p002_c05",
+     "173920_p002_c03",
+     "170620_p055_c03"
+    ],
+    "vector": [
+     "174961_p002_c01",
+     "173920_p002_c01",
+     "174932_p002_c05",
+     "163057_p002_c05",
+     "174890_p002_c04"
+    ],
+    "rrf": [
+     "173920_p002_c01",
+     "174961_p002_c01",
+     "174932_p002_c05",
+     "163057_p002_c05",
+     "174890_p002_c04"
+    ],
+    "rerank": [
+     "173920_p002_c01",
+     "174961_p002_c01",
+     "174932_p002_c05",
+     "174890_p002_c04",
+     "163057_p002_c05"
+    ]
+   }
+  },
+  {
+   "id": "q059",
+   "style": "luật",
+   "question": "Cơ quan nhà nước có thẩm quyền ký kết hợp đồng dự án đầu tư kinh doanh thể thao dịch vụ giao thông đường bộ được xác định là cơ quan nào",
+   "original": "Cơ quan nhượng quyền thu phí sử dụng đường bộ cao tốc được xác định là cơ quan nào?",
+   "gold": "172772_p007_c04",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p069_c09",
+     "172475_p048_c02",
+     "173895_p047_c07",
+     "173895_p069_c10",
+     "172771_p032_c05"
+    ],
+    "vector": [
+     "172772_p007_c04",
+     "151447_p002_c04",
+     "173895_p069_c06",
+     "172475_p084_c04",
+     "172771_p003_c06"
+    ],
+    "rrf": [
+     "172771_p003_c06",
+     "173895_p069_c06",
+     "173895_p069_c09",
+     "172772_p007_c04",
+     "172475_p048_c02"
+    ],
+    "rerank": [
+     "172771_p003_c06",
+     "173895_p069_c10",
+     "173895_p069_c09",
+     "173895_p047_c07",
+     "172771_p036_c05"
+    ]
+   }
+  },
+  {
+   "id": "q060",
+   "style": "đời thường",
+   "question": "Hành vi đưa phương tiện không đảm bảo an toàn kỹ thuật và bảo vệ môi trường tham gia giao thông đường bộ có bị nghiêm cấm không",
+   "original": "Hành vi sử dụng phương tiện không đảm bảo an toàn kỹ thuật tham gia giao thông có bị cấm không?",
+   "gold": "170620_p009_c08",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p009_c08",
+     "170620_p043_c02",
+     "170620_p009_c09",
+     "173068_p003_c02",
+     "172475_p077_c02"
+    ],
+    "vector": [
+     "173920_p032_c33",
+     "173920_p047_c17",
+     "173920_p032_c42",
+     "173920_p017_c02",
+     "173920_p032_c32"
+    ],
+    "rrf": [
+     "173920_p032_c42",
+     "173920_p032_c45",
+     "170620_p009_c02",
+     "170620_p009_c08",
+     "173920_p032_c33"
+    ],
+    "rerank": [
+     "170620_p009_c08",
+     "170620_p009_c09",
+     "173920_p032_c45",
+     "173920_p032_c42",
+     "170620_p043_c02"
+    ]
+   }
+  },
+  {
+   "id": "q061",
+   "style": "đời thường",
+   "question": "Xử phạt vi phạm hành chính đối với người điều khiển xe đạp không có hệ thống hãm hoặc có hệ thống hãm nhưng không có tác dụng theo quy định",
+   "original": "Đi xe đạp không có phanh hoặc phanh không ăn bị phạt tiền bao nhiêu?",
+   "gold": "173920_p015_c02",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 3
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p016_c01",
+     "173920_p014_c01",
+     "173920_p015_c02",
+     "173920_p013_c06",
+     "173920_p013_c02"
+    ],
+    "vector": [
+     "173920_p015_c02",
+     "173920_p009_c01",
+     "173920_p014_c01",
+     "173920_p009_c04",
+     "173920_p009_c06"
+    ],
+    "rrf": [
+     "173920_p015_c02",
+     "173920_p014_c01",
+     "173920_p013_c02",
+     "173920_p009_c01",
+     "173920_p039_c03"
+    ],
+    "rerank": [
+     "173920_p015_c02",
+     "173920_p016_c01",
+     "173920_p014_c01",
+     "173920_p013_c06",
+     "173920_p013_c02"
+    ]
+   }
+  },
+  {
+   "id": "q062",
+   "style": "đời thường",
+   "question": "Quy định về xếp hàng hóa trên xe mô tô, xe gắn máy",
+   "original": "Quy định về chiều rộng và chiều dài chở hàng hóa trên xe máy được áp dụng như thế nào?",
+   "gold": "179198_p017_c04",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p016_c06",
+     "179198_p017_c04",
+     "170620_p033_c05",
+     "170620_p033_c02",
+     "170620_p033_c03"
+    ],
+    "vector": [
+     "170620_p033_c05",
+     "179198_p016_c06",
+     "179198_p017_c04",
+     "179198_p047_c01",
+     "179198_p046_c01"
+    ],
+    "rrf": [
+     "179198_p016_c06",
+     "170620_p033_c05",
+     "179198_p017_c04",
+     "179198_p013_c05",
+     "170620_p033_c03"
+    ],
+    "rerank": [
+     "170620_p033_c05",
+     "170620_p047_c01",
+     "179198_p016_c06",
+     "179198_p017_c04",
+     "170620_p033_c03"
+    ]
+   }
+  },
+  {
+   "id": "q063",
+   "style": "luật",
+   "question": "thành viên gia đình có trách nhiệm nhắc nhở, hướng dẫn người điều khiển xe mô tô, xe gắn máy, xe thô sơ chở trẻ em tuân thủ quy định về bảo đảm trật tự, an toàn giao thông đường bộ",
+   "original": "Thành viên gia đình có trách nhiệm nhắc nhở điều gì khi chở trẻ nhỏ bằng xe máy?",
+   "gold": "170620_p005_c07",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p005_c07",
+     "170620_p047_c03",
+     "174961_p006_c04",
+     "174961_p006_c05",
+     "172475_p065_c01"
+    ],
+    "vector": [
+     "170620_p005_c07",
+     "174961_p006_c05",
+     "173920_p009_c07",
+     "173920_p009_c02",
+     "170620_p031_c03"
+    ],
+    "rrf": [
+     "170620_p005_c07",
+     "174961_p006_c05",
+     "173920_p009_c07",
+     "174961_p006_c04",
+     "170620_p047_c01"
+    ],
+    "rerank": [
+     "170620_p005_c07",
+     "174961_p006_c05",
+     "174961_p006_c04",
+     "170620_p046_c03",
+     "170620_p047_c01"
+    ]
+   }
+  },
+  {
+   "id": "q064",
+   "style": "luật",
+   "question": "căn cứ xác định mức thu phí sử dụng đường bộ cao tốc đối với tuyến đường bộ cao tốc thuộc tài sản kết cấu hạ tầng giao thông đường bộ do Nhà nước đầu tư, quản lý",
+   "original": "Cơ sở nào để xác định mức phí cụ thể áp dụng cho từng tuyến hoặc đoạn tuyến đường cao tốc thuộc phạm vi quản lý của Bộ Giao thông vận tải?",
+   "gold": "172772_p009_c03",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 9
+    },
+    "rrf": {
+     "article": 7,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 3,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172772_p010_c04",
+     "172772_p010_c01",
+     "172772_p010_c02",
+     "172772_p007_c01",
+     "172772_p001_c01"
+    ],
+    "vector": [
+     "172772_p009_c01",
+     "172772_p001_c01",
+     "172772_p010_c02",
+     "172475_p050_c01",
+     "172772_p010_c03"
+    ],
+    "rrf": [
+     "172772_p010_c02",
+     "172772_p001_c01",
+     "172772_p010_c01",
+     "172772_p010_c03",
+     "172772_p010_c04"
+    ],
+    "rerank": [
+     "172772_p010_c05",
+     "172475_p050_c01",
+     "172772_p009_c03",
+     "172772_p010_c03",
+     "172772_p010_c02"
+    ]
+   }
+  },
+  {
+   "id": "q065",
+   "style": "luật",
+   "question": "Nguyên tắc quản lý, vận hành, khai thác và sử dụng hệ thống quản lý giao thông thông minh",
+   "original": "Những nguyên tắc nào được áp dụng trong việc quản lý, vận hành, khai thác và sử dụng hệ thống quản lý giao thông thông minh?",
+   "gold": "173895_p065_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p065_c01",
+     "173895_p065_c03",
+     "173895_p065_c02",
+     "172475_p035_c05",
+     "172475_p036_c02"
+    ],
+    "vector": [
+     "173895_p065_c03",
+     "173895_p065_c01",
+     "173895_p065_c02",
+     "172475_p040_c02",
+     "173895_p064_c01"
+    ],
+    "rrf": [
+     "173895_p065_c01",
+     "173895_p065_c03",
+     "173895_p065_c02",
+     "172475_p040_c02",
+     "173895_p064_c01"
+    ],
+    "rerank": [
+     "173895_p065_c03",
+     "173895_p065_c02",
+     "173895_p065_c01",
+     "172475_p040_c02",
+     "172475_p049_c02"
+    ]
+   }
+  },
+  {
+   "id": "q066",
+   "style": "luật",
+   "question": "Xử phạt người đi bộ đi vào đường cao tốc, đu bám vào phương tiện đang chạy",
+   "original": "Mức xử phạt đối với người đi bộ đi vào đường cao tốc hoặc đu bám vào phương tiện đang chạy được quy định như thế nào?",
+   "gold": "173920_p010_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p010_c02",
+     "170620_p030_c01",
+     "173920_p009_c08",
+     "173920_p011_c03",
+     "173920_p007_c17"
+    ],
+    "vector": [
+     "173920_p010_c02",
+     "173920_p010_c01",
+     "170620_p030_c01",
+     "170620_p030_c02",
+     "170620_p010_c01"
+    ],
+    "rrf": [
+     "173920_p010_c02",
+     "170620_p030_c01",
+     "170620_p025_c03",
+     "173920_p009_c08",
+     "170620_p025_c01"
+    ],
+    "rerank": [
+     "173920_p010_c02",
+     "173920_p009_c08",
+     "173920_p033_c02",
+     "173920_p010_c01",
+     "173920_p007_c17"
+    ]
+   }
+  },
+  {
+   "id": "q067",
+   "style": "luật",
+   "question": "Cơ quan nào chịu trách nhiệm phối hợp điều hành giao thông trên cầu đường bộ",
+   "original": "Cơ quan nào chịu trách nhiệm phối hợp điều hành giao thông trên cầu đường bộ?",
+   "gold": "166909_p005_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "166909_p005_c04",
+     "166909_p004_c01",
+     "170620_p087_c07",
+     "170620_p082_c03",
+     "166909_p004_c02"
+    ],
+    "vector": [
+     "166909_p005_c04",
+     "166909_p005_c03",
+     "170620_p087_c07",
+     "172475_p082_c02",
+     "170620_p087_c02"
+    ],
+    "rrf": [
+     "166909_p005_c04",
+     "170620_p087_c07",
+     "172475_p082_c02",
+     "166909_p005_c03",
+     "166909_p005_c01"
+    ],
+    "rerank": [
+     "166909_p005_c04",
+     "173895_p024_c03",
+     "174890_p008_c02",
+     "170620_p078_c02",
+     "172475_p082_c03"
+    ]
+   }
+  },
+  {
+   "id": "q068",
+   "style": "đời thường",
+   "question": "hành vi tụ tập cổ vũ, kích động người khác điều khiển xe chạy quá tốc độ quy định, lạng lách, đánh võng, đuổi xe trái phép trên đường bộ bị phạt tiền bao nhiêu",
+   "original": "Ra đường xem tụ tập cổ vũ người khác đua xe trái phép hoặc lạng lách đánh võng thì bị phạt bao nhiêu tiền?",
+   "gold": "173920_p035_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p035_c01",
+     "173920_p006_c29",
+     "170620_p009_c05",
+     "173920_p007_c15",
+     "173920_p007_c04"
+    ],
+    "vector": [
+     "173920_p035_c01",
+     "173920_p006_c29",
+     "173920_p006_c25",
+     "173920_p006_c22",
+     "173920_p006_c31"
+    ],
+    "rrf": [
+     "173920_p035_c01",
+     "173920_p006_c29",
+     "173920_p006_c31",
+     "173920_p006_c22",
+     "170620_p009_c05"
+    ],
+    "rerank": [
+     "173920_p035_c01",
+     "173920_p007_c15",
+     "173920_p006_c29",
+     "173920_p009_c05",
+     "173920_p007_c04"
+    ]
+   }
+  },
+  {
+   "id": "q069",
+   "style": "đời thường",
+   "question": "Hệ thống dữ liệu về y tế của người lái xe lưu giữ những thông tin gì về cơ sở khám bệnh và thời hạn khám sức khỏe định kỳ",
+   "original": "Hệ thống quản lý sức khỏe tài xế lưu giữ những thông tin gì về nơi khám bệnh và thời gian khám định kỳ?",
+   "gold": "171712_p005_c03",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 3
+    },
+    "vector": {
+     "article": 3,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "171712_p009_c01",
+     "171712_p009_c03",
+     "171712_p005_c03",
+     "171712_p007_c02",
+     "170620_p059_c02"
+    ],
+    "vector": [
+     "174961_p011_c16",
+     "174961_p011_c15",
+     "171712_p005_c04",
+     "171712_p005_c02",
+     "171712_p009_c03"
+    ],
+    "rrf": [
+     "171712_p009_c03",
+     "171712_p009_c02",
+     "171712_p005_c03",
+     "171712_p005_c01",
+     "171712_p012_c11"
+    ],
+    "rerank": [
+     "174961_p011_c20",
+     "171712_p005_c03",
+     "171712_p010_c03",
+     "171712_p009_c03",
+     "171712_p003_c05"
+    ]
+   }
+  },
+  {
+   "id": "q070",
+   "style": "luật",
+   "question": "Cảnh sát giao thông được dừng phương tiện tham gia giao thông đường bộ để kiểm soát trong những trường hợp nào",
+   "original": "Cảnh sát giao thông căn cứ vào đâu để được dừng phương tiện kiểm tra, kiểm soát?",
+   "gold": "170620_p066_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p066_c01",
+     "174932_p012_c01",
+     "174932_p012_c07",
+     "170620_p072_c01",
+     "163057_p016_c01"
+    ],
+    "vector": [
+     "170620_p066_c01",
+     "163057_p016_c01",
+     "174932_p012_c06",
+     "163057_p016_c07",
+     "174932_p013_c04"
+    ],
+    "rrf": [
+     "170620_p066_c01",
+     "163057_p016_c01",
+     "174932_p012_c01",
+     "174932_p012_c06",
+     "170620_p066_c02"
+    ],
+    "rerank": [
+     "163057_p016_c01",
+     "170620_p066_c01",
+     "174932_p012_c01",
+     "163057_p008_c01",
+     "174932_p012_c06"
+    ]
+   }
+  },
+  {
+   "id": "q071",
+   "style": "đời thường",
+   "question": "đường một chiều là gì, đường đôi là gì, khu vực đông dân cư là gì",
+   "original": "Thế nào là đường một chiều, đường đôi và khu vực đông dân cư theo quy định?",
+   "gold": "173068_p003_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173068_p003_c01",
+     "173068_p006_c01",
+     "173068_p010_c04",
+     "173068_p006_c02",
+     "172475_p028_c06"
+    ],
+    "vector": [
+     "173068_p003_c01",
+     "172475_p009_c04",
+     "173068_p003_c02",
+     "172475_p009_c02",
+     "170620_p002_c06"
+    ],
+    "rrf": [
+     "173068_p003_c01",
+     "172475_p009_c03",
+     "172475_p028_c06",
+     "172475_p009_c01",
+     "172475_p008_c02"
+    ],
+    "rerank": [
+     "173068_p003_c01",
+     "173068_p010_c04",
+     "173068_p006_c01",
+     "173068_p006_c02",
+     "173068_p003_c02"
+    ]
+   }
+  },
+  {
+   "id": "q072",
+   "style": "luật",
+   "question": "Trách nhiệm của đơn vị kinh doanh khai thác bến xe và đơn vị kinh doanh dịch vụ trạm dừng nghỉ trong quản lý và vận hành công trình theo quy định của pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Chủ bến xe và trạm dừng nghỉ có trách nhiệm gì trong việc quản lý và vận hành công trình?",
+   "gold": "172475_p037_c06",
+   "ranks": {
+    "bm25": {
+     "article": 8,
+     "chunk": 8
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p072_c05",
+     "172475_p072_c01",
+     "172475_p072_c03",
+     "172475_p072_c04",
+     "172475_p057_c01"
+    ],
+    "vector": [
+     "172475_p072_c05",
+     "172475_p072_c02",
+     "172475_p072_c04",
+     "172475_p072_c03",
+     "172475_p072_c01"
+    ],
+    "rrf": [
+     "172475_p072_c05",
+     "172475_p072_c01",
+     "172475_p072_c03",
+     "172475_p072_c04",
+     "172475_p057_c01"
+    ],
+    "rerank": [
+     "172475_p037_c06",
+     "172475_p072_c05",
+     "172475_p072_c03",
+     "172475_p072_c04",
+     "172475_p073_c03"
+    ]
+   }
+  },
+  {
+   "id": "q073",
+   "style": "đời thường",
+   "question": "Trách nhiệm chi trả chi phí khảo sát và gia cường đường bộ khi lưu hành phương tiện giao tải trọng, khổ giới hạn vượt quá quy định của đường bộ",
+   "original": "Ai phải chịu chi phí khảo sát và gia cường đường khi cho xe siêu trường siêu trọng đi qua?",
+   "gold": "170620_p052_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p052_c05",
+     "179198_p008_c05",
+     "170620_p052_c11",
+     "170620_p052_c07",
+     "179198_p001_c01"
+    ],
+    "vector": [
+     "179198_p048_c06",
+     "170620_p052_c05",
+     "172475_p029_c05",
+     "179198_p008_c05",
+     "173895_p046_c03"
+    ],
+    "rrf": [
+     "170620_p052_c05",
+     "179198_p008_c05",
+     "179198_p023_c04",
+     "170620_p052_c07",
+     "179198_p048_c06"
+    ],
+    "rerank": [
+     "170620_p052_c05",
+     "172475_p027_c03",
+     "179198_p008_c05",
+     "179198_p049_c01",
+     "170620_p052_c07"
+    ]
+   }
+  },
+  {
+   "id": "q074",
+   "style": "luật",
+   "question": "Các loại phương tiện nào thuộc nhóm xe cơ giới đường bộ theo quy định của Luật Trật tự, an toàn giao thông đường bộ 2024?",
+   "original": "Những loại phương tiện nào được xếp vào nhóm xe cơ giới đường bộ?",
+   "gold": "125142_p003_c02",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 6,
+     "chunk": 6
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p065_c07",
+     "174961_p025_c01",
+     "170620_p007_c01",
+     "173920_p047_c30",
+     "179198_p008_c05"
+    ],
+    "vector": [
+     "170620_p034_c08",
+     "166909_p003_c06",
+     "170620_p034_c01",
+     "111475_p003_c02",
+     "170620_p034_c02"
+    ],
+    "rrf": [
+     "170620_p034_c08",
+     "170620_p002_c02",
+     "170620_p065_c07",
+     "174961_p025_c01",
+     "166909_p003_c06"
+    ],
+    "rerank": [
+     "111475_p003_c02",
+     "166909_p003_c06",
+     "170620_p034_c01",
+     "125142_p003_c02",
+     "170620_p034_c05"
+    ]
+   }
+  },
+  {
+   "id": "q075",
+   "style": "luật",
+   "question": "Quy định về việc đấu nối đường vào quốc lộ hoặc đường cao tốc theo Luật Trật tự, an toàn giao thông đường bộ 2024.",
+   "original": "Việc xây dựng nút giao nối với quốc lộ hoặc đường cao tốc phải tuân theo quy định nào?",
+   "gold": "173895_p030_c01",
+   "ranks": {
+    "bm25": {
+     "article": 10,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 10,
+     "chunk": 10
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p029_c06",
+     "173895_p028_c09",
+     "172475_p030_c03",
+     "173895_p029_c12",
+     "173895_p028_c02"
+    ],
+    "vector": [
+     "172475_p030_c03",
+     "173895_p029_c03",
+     "173895_p029_c12",
+     "173895_p029_c01",
+     "173895_p029_c08"
+    ],
+    "rrf": [
+     "172475_p030_c03",
+     "173895_p029_c12",
+     "173895_p029_c06",
+     "173895_p028_c09",
+     "173895_p028_c02"
+    ],
+    "rerank": [
+     "173895_p029_c06",
+     "172475_p030_c03",
+     "173895_p029_c01",
+     "173895_p027_c07",
+     "173895_p029_c12"
+    ]
+   }
+  },
+  {
+   "id": "q076",
+   "style": "luật",
+   "question": "Trách nhiệm cung cấp thông tin về phương tiện giao thông của nhà cung cấp dịch vụ thanh toán điện tử giao thông khi có yêu cầu của cơ quan có thẩm quyền theo quy định pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Khi có yêu cầu từ cơ quan có thẩm quyền, Nhà cung cấp dịch vụ thanh toán điện tử giao thông có trách nhiệm cung cấp những thông tin gì về phương tiện?",
+   "gold": "172771_p033_c08",
+   "ranks": {
+    "bm25": {
+     "article": 7,
+     "chunk": 7
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p027_c01",
+     "172771_p012_c06",
+     "172771_p025_c01",
+     "172771_p032_c05",
+     "172771_p013_c03"
+    ],
+    "vector": [
+     "172771_p026_c02",
+     "172771_p033_c08",
+     "172771_p026_c01",
+     "172771_p032_c07",
+     "172771_p033_c03"
+    ],
+    "rrf": [
+     "172771_p033_c08",
+     "172771_p025_c02",
+     "172771_p026_c01",
+     "172771_p033_c03",
+     "172771_p032_c05"
+    ],
+    "rerank": [
+     "172771_p033_c08",
+     "172771_p026_c01",
+     "172771_p032_c05",
+     "172771_p026_c02",
+     "172771_p027_c01"
+    ]
+   }
+  },
+  {
+   "id": "q077",
+   "style": "luật",
+   "question": "Quy định về thẩm quyền, mức thu, chế độ thu, nộp, quản lý và sử dụng phí sát hạch lái xe; lệ phí đăng ký, cấp biển phương tiện giao thông cơ giới đường bộ được căn cứ vào đâu",
+   "original": "Quy định về mức thu phí sát hạch lái xe và lệ phí đăng ký xe được căn cứ vào đâu?",
+   "gold": "186156_p003_c01",
+   "ranks": {
+    "bm25": {
+     "article": 6,
+     "chunk": 6
+    },
+    "vector": {
+     "article": 6,
+     "chunk": 6
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 8,
+     "chunk": 8
+    }
+   },
+   "top5": {
+    "bm25": [
+     "186156_p005_c02",
+     "186156_p001_c01",
+     "111475_p005_c01",
+     "111475_p004_c04",
+     "111475_p006_c02"
+    ],
+    "vector": [
+     "186156_p002_c01",
+     "173738_p027_c01",
+     "175618_p037_c01",
+     "173738_p037_c02",
+     "186156_p001_c01"
+    ],
+    "rrf": [
+     "186156_p001_c01",
+     "111475_p004_c04",
+     "186156_p003_c01",
+     "186156_p002_c01",
+     "111475_p006_c02"
+    ],
+    "rerank": [
+     "111475_p002_c04",
+     "186156_p005_c02",
+     "186156_p001_c01",
+     "111475_p005_c02",
+     "186156_p006_c03"
+    ]
+   }
+  },
+  {
+   "id": "q078",
+   "style": "đời thường",
+   "question": "quy tắc xếp hàng hóa trên xe thô sơ giới hạn chiều dài và chiều rộng vượt quá thân xe và bánh xe bao nhiêu khi tham gia giao thông đường bộ",
+   "original": "Khi chở hàng hóa bằng xe thô sơ, kích thước và chiều dài hàng hóa được phép vượt quá thân xe và bánh xe là bao nhiêu để đảm bảo an toàn?",
+   "gold": "170620_p031_c05",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p017_c05",
+     "170620_p031_c05",
+     "179198_p013_c02",
+     "179198_p017_c04",
+     "179198_p017_c01"
+    ],
+    "vector": [
+     "179198_p017_c05",
+     "170620_p031_c05",
+     "179198_p017_c02",
+     "179198_p013_c02",
+     "179198_p013_c01"
+    ],
+    "rrf": [
+     "179198_p017_c05",
+     "170620_p031_c05",
+     "179198_p013_c02",
+     "179198_p017_c02",
+     "179198_p017_c01"
+    ],
+    "rerank": [
+     "170620_p031_c05",
+     "179198_p017_c02",
+     "179198_p013_c02",
+     "174961_p031_c01",
+     "179198_p017_c05"
+    ]
+   }
+  },
+  {
+   "id": "q079",
+   "style": "đời thường",
+   "question": "Cảnh sát cơ động được giao quyền xử phạt vi phạm hành chính đối với những hành vi vi phạm nào trong lĩnh vực giao thông đường bộ",
+   "original": "Lực lượng cảnh sát cơ động có quyền xử phạt các lỗi vi phạm giao thông nào?",
+   "gold": "185666_p014_c04",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p041_c03",
+     "173920_p001_c01",
+     "173920_p046_c01",
+     "173920_p004_c01",
+     "173920_p052_c01"
+    ],
+    "vector": [
+     "185666_p014_c04",
+     "173920_p041_c03",
+     "173920_p043_c06",
+     "185666_p016_c06",
+     "173920_p041_c02"
+    ],
+    "rrf": [
+     "173920_p041_c03",
+     "185666_p014_c04",
+     "173920_p041_c06",
+     "174890_p005_c04",
+     "173920_p041_c02"
+    ],
+    "rerank": [
+     "173920_p041_c03",
+     "185666_p014_c04",
+     "173920_p041_c02",
+     "174890_p005_c04",
+     "173920_p001_c01"
+    ]
+   }
+  },
+  {
+   "id": "q080",
+   "style": "luật",
+   "question": "Cơ quan nào có trách nhiệm thực hiện công tác chỉ huy, điều khiển giao thông đường bộ",
+   "original": "Đơn vị nào chịu trách nhiệm thực hiện công tác chỉ huy và điều khiển giao thông trên một tuyến đường cụ thể?",
+   "gold": "174890_p008_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 6
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174890_p008_c01",
+     "174890_p008_c02",
+     "174890_p024_c01",
+     "174890_p014_c03",
+     "174890_p007_c04"
+    ],
+    "vector": [
+     "174890_p005_c05",
+     "174890_p008_c01",
+     "174890_p008_c02",
+     "174890_p014_c01",
+     "174890_p005_c01"
+    ],
+    "rrf": [
+     "174890_p008_c01",
+     "174890_p008_c02",
+     "174890_p014_c03",
+     "174890_p014_c01",
+     "174890_p005_c07"
+    ],
+    "rerank": [
+     "174890_p008_c02",
+     "174890_p014_c03",
+     "174890_p024_c01",
+     "174890_p014_c01",
+     "174890_p005_c01"
+    ]
+   }
+  },
+  {
+   "id": "q081",
+   "style": "đời thường",
+   "question": "chủ phương tiện phải đảm bảo số dư tài khoản giao thông đủ để thanh toán khi xe qua trạm thu phí điện tử không dừng",
+   "original": "Chủ xe cần lưu ý điều kiện gì về tài chính khi thanh toán phí đường bộ điện tử?",
+   "gold": "172771_p012_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 5
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p012_c02",
+     "172771_p012_c03",
+     "172771_p018_c02",
+     "172771_p018_c01",
+     "172771_p012_c01"
+    ],
+    "vector": [
+     "172771_p012_c01",
+     "172771_p031_c04",
+     "172771_p012_c03",
+     "172771_p012_c02",
+     "172771_p036_c06"
+    ],
+    "rrf": [
+     "172771_p012_c02",
+     "172771_p012_c03",
+     "172771_p012_c01",
+     "172771_p018_c02",
+     "172771_p015_c06"
+    ],
+    "rerank": [
+     "172771_p012_c01",
+     "172771_p018_c02",
+     "172772_p012_c10",
+     "172771_p015_c04",
+     "172771_p012_c03"
+    ]
+   }
+  },
+  {
+   "id": "q082",
+   "style": "luật",
+   "question": "Cơ quan có thẩm quyền tổ chức thu phí, lệ phí sát hạch, cấp giấy phép lái xe và đăng ký xe",
+   "original": "Những cơ quan nào có thẩm quyền tổ chức thu các khoản phí và lệ phí liên quan đến sát hạch, cấp bằng lái xe và đăng ký xe?",
+   "gold": "186156_p002_c01",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "186156_p006_c03",
+     "186156_p002_c01",
+     "186156_p002_c02",
+     "186156_p001_c02",
+     "186156_p003_c01"
+    ],
+    "vector": [
+     "186156_p002_c01",
+     "173738_p027_c01",
+     "173738_p037_c02",
+     "173738_p036_c01",
+     "186156_p002_c02"
+    ],
+    "rrf": [
+     "186156_p002_c01",
+     "186156_p002_c02",
+     "186156_p006_c03",
+     "186156_p006_c04",
+     "173738_p027_c01"
+    ],
+    "rerank": [
+     "186156_p002_c01",
+     "186156_p002_c02",
+     "186156_p006_c03",
+     "111475_p005_c01",
+     "111475_p005_c02"
+    ]
+   }
+  },
+  {
+   "id": "q083",
+   "style": "đời thường",
+   "question": "Cơ quan quản lý đường bộ là cơ quan nào theo quy định pháp luật",
+   "original": "Cơ quan nào được định nghĩa là cơ quan quản lý đường bộ theo quy định?",
+   "gold": "151447_p002_c03",
+   "ranks": {
+    "bm25": {
+     "article": 5,
+     "chunk": 5
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172772_p012_c01",
+     "172772_p007_c01",
+     "172475_p015_c05",
+     "172475_p002_c07",
+     "151447_p002_c03"
+    ],
+    "vector": [
+     "172475_p002_c07",
+     "151447_p002_c03",
+     "172475_p002_c08",
+     "172475_p082_c02",
+     "173895_p024_c03"
+    ],
+    "rrf": [
+     "172475_p002_c07",
+     "151447_p002_c03",
+     "172772_p012_c01",
+     "172772_p007_c01",
+     "172475_p008_c07"
+    ],
+    "rerank": [
+     "172475_p002_c07",
+     "151447_p002_c03",
+     "172772_p012_c01",
+     "151447_p012_c01",
+     "172772_p007_c01"
+    ]
+   }
+  },
+  {
+   "id": "q084",
+   "style": "luật",
+   "question": "kinh doanh vận tải hành khách theo hợp đồng bằng xe ô tô",
+   "original": "Hoạt động kinh doanh vận tải hành khách theo hợp đồng bằng xe ô tô chở người được quy định như thế nào?",
+   "gold": "172475_p056_c10",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p056_c06",
+     "172475_p056_c10",
+     "173920_p020_c07",
+     "172475_p058_c02",
+     "172475_p058_c01"
+    ],
+    "vector": [
+     "172475_p056_c10",
+     "172475_p056_c05",
+     "185666_p010_c04",
+     "185666_p010_c05",
+     "172475_p066_c01"
+    ],
+    "rrf": [
+     "172475_p056_c10",
+     "172475_p056_c06",
+     "173920_p020_c07",
+     "172475_p056_c05",
+     "172475_p056_c07"
+    ],
+    "rerank": [
+     "172475_p056_c10",
+     "172475_p056_c06",
+     "172475_p058_c02",
+     "172475_p056_c05",
+     "172475_p057_c01"
+    ]
+   }
+  },
+  {
+   "id": "q085",
+   "style": "đời thường",
+   "question": "phương tiện chở hàng siêu trường siêu trọng tham gia giao thông cần đáp ứng điều kiện gì về giấy phép lưu hành xe trên đường bộ",
+   "original": "Xe chở hàng siêu trường siêu trọng cần phải đáp ứng điều kiện gì về giấy phép khi tham gia giao thông?",
+   "gold": "170620_p053_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p053_c07",
+     "179198_p001_c01",
+     "174961_p031_c02",
+     "179198_p022_c06",
+     "179198_p032_c02"
+    ],
+    "vector": [
+     "170620_p053_c02",
+     "179198_p011_c01",
+     "179198_p022_c02",
+     "170620_p053_c04",
+     "179198_p012_c02"
+    ],
+    "rrf": [
+     "179198_p012_c02",
+     "170620_p053_c02",
+     "170620_p053_c07",
+     "179198_p012_c01",
+     "179198_p001_c01"
+    ],
+    "rerank": [
+     "179198_p012_c02",
+     "170620_p053_c02",
+     "170620_p053_c04",
+     "179198_p022_c01",
+     "179198_p011_c01"
+    ]
+   }
+  },
+  {
+   "id": "q086",
+   "style": "luật",
+   "question": "Chủ phương tiện giao thông đường bộ có trách nhiệm thanh toán tiền sử dụng đường bộ cao tốc đối với phương tiện giao thông đi trên tuyến đường bộ cao tốc",
+   "original": "Những ai có trách nhiệm thanh toán phí sử dụng đường bộ cao tốc?",
+   "gold": "172772_p005_c02",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 7,
+     "chunk": 7
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172772_p012_c10",
+     "172772_p012_c06",
+     "172772_p009_c02",
+     "172771_p012_c02",
+     "172772_p007_c02"
+    ],
+    "vector": [
+     "172772_p005_c02",
+     "172772_p012_c10",
+     "172772_p012_c06",
+     "172772_p007_c02",
+     "172771_p031_c03"
+    ],
+    "rrf": [
+     "172772_p012_c10",
+     "172772_p012_c06",
+     "172772_p007_c02",
+     "172771_p012_c02",
+     "172772_p012_c02"
+    ],
+    "rerank": [
+     "172772_p012_c10",
+     "172772_p012_c06",
+     "172771_p031_c04",
+     "172772_p005_c02",
+     "172771_p003_c05"
+    ]
+   }
+  },
+  {
+   "id": "q087",
+   "style": "luật",
+   "question": "Cơ sở đào tạo lái xe mô tô được phân loại thành những loại nào và được phép đào tạo các hạng giấy phép lái xe nào",
+   "original": "Sân tập lái xe mô tô được phân loại thành những loại nào và cung cấp dịch vụ sát hạch cho các hạng giấy phép lái xe nào?",
+   "gold": "173738_p003_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 9,
+     "chunk": 9
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173738_p003_c03",
+     "179201_p030_c02",
+     "179201_p005_c01",
+     "179201_p004_c01",
+     "179201_p025_c07"
+    ],
+    "vector": [
+     "179201_p004_c01",
+     "179201_p008_c02",
+     "179201_p004_c02",
+     "179201_p005_c05",
+     "179201_p030_c02"
+    ],
+    "rrf": [
+     "179201_p004_c01",
+     "179201_p030_c02",
+     "179201_p005_c01",
+     "179201_p005_c05",
+     "170620_p060_c08"
+    ],
+    "rerank": [
+     "173738_p003_c05",
+     "179201_p004_c01",
+     "179201_p009_c05",
+     "179201_p030_c02",
+     "179201_p030_c01"
+    ]
+   }
+  },
+  {
+   "id": "q088",
+   "style": "đời thường",
+   "question": "thông tin, hình ảnh thu được từ thiết bị ghi hình của phương tiện thiết bị kỹ thuật nghiệp vụ",
+   "original": "Kết quả thu được từ máy quay hay thiết bị nghiệp vụ dùng để phạt nguội gồm những gì?",
+   "gold": "174932_p015_c02",
+   "ranks": {
+    "bm25": {
+     "article": 6,
+     "chunk": 6
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 6,
+     "chunk": 6
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p029_c01",
+     "174932_p025_c01",
+     "174932_p025_c02",
+     "163057_p029_c02",
+     "163057_p019_c02"
+    ],
+    "vector": [
+     "163057_p019_c02",
+     "174932_p015_c02",
+     "163057_p029_c02",
+     "174932_p025_c02",
+     "163057_p029_c01"
+    ],
+    "rrf": [
+     "163057_p029_c01",
+     "163057_p019_c02",
+     "174932_p025_c02",
+     "163057_p029_c02",
+     "174932_p025_c01"
+    ],
+    "rerank": [
+     "163057_p019_c02",
+     "174932_p015_c02",
+     "174932_p015_c03",
+     "163057_p019_c03",
+     "174932_p005_c05"
+    ]
+   }
+  },
+  {
+   "id": "q089",
+   "style": "đời thường",
+   "question": "Cơ quan nào có trách nhiệm cập nhật thông tin về tải trọng và kích thước giới hạn của đường bộ",
+   "original": "Cơ quan nào có trách nhiệm cập nhật thông tin về tải trọng và kích thước giới hạn của đường bộ?",
+   "gold": "179198_p007_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 7
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 4
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 5
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 6
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p007_c01",
+     "172475_p027_c03",
+     "179198_p007_c05",
+     "172475_p027_c02",
+     "170620_p052_c01"
+    ],
+    "vector": [
+     "179198_p007_c01",
+     "179198_p007_c04",
+     "172475_p027_c03",
+     "179198_p007_c03",
+     "179198_p007_c05"
+    ],
+    "rrf": [
+     "179198_p007_c01",
+     "172475_p027_c03",
+     "179198_p007_c05",
+     "179198_p007_c04",
+     "179198_p007_c03"
+    ],
+    "rerank": [
+     "179198_p007_c01",
+     "172475_p027_c03",
+     "166909_p009_c03",
+     "179198_p007_c04",
+     "179198_p007_c02"
+    ]
+   }
+  },
+  {
+   "id": "q090",
+   "style": "luật",
+   "question": "Những đối tượng nào có trách nhiệm phải nộp phí sử dụng đường bộ đối với phương tiện giao thông cơ giới đường bộ",
+   "original": "Những đối tượng nào có trách nhiệm phải thực hiện việc nộp phí sử dụng đường bộ đối với phương tiện?",
+   "gold": "165031_p002_c01",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 3,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "165031_p007_c04",
+     "125142_p009_c04",
+     "172771_p003_c02",
+     "165031_p007_c02",
+     "146222_p002_c02"
+    ],
+    "vector": [
+     "165031_p002_c01",
+     "172772_p005_c02",
+     "172772_p012_c10",
+     "165031_p004_c08",
+     "172772_p005_c01"
+    ],
+    "rrf": [
+     "172772_p005_c02",
+     "165031_p002_c01",
+     "165031_p004_c07",
+     "172772_p012_c10",
+     "165031_p004_c08"
+    ],
+    "rerank": [
+     "111475_p001_c01",
+     "172772_p005_c02",
+     "165031_p002_c01",
+     "172772_p012_c10",
+     "172772_p012_c06"
+    ]
+   }
+  },
+  {
+   "id": "q091",
+   "style": "luật",
+   "question": "các trường hợp tạm dừng khai thác đường cao tốc và các phương tiện được miễn trừ",
+   "original": "Trong những trường hợp nào thì đường cao tốc bị tạm dừng khai thác và các phương tiện nào được miễn trừ?",
+   "gold": "172475_p051_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p051_c01",
+     "172475_p051_c02",
+     "172475_p051_c04",
+     "172475_p025_c03",
+     "172475_p051_c05"
+    ],
+    "vector": [
+     "172475_p051_c02",
+     "172475_p051_c01",
+     "172475_p051_c04",
+     "172475_p051_c05",
+     "172772_p006_c01"
+    ],
+    "rrf": [
+     "172475_p051_c01",
+     "172475_p051_c02",
+     "172475_p051_c04",
+     "172475_p051_c05",
+     "172475_p051_c03"
+    ],
+    "rerank": [
+     "172475_p051_c01",
+     "172475_p051_c02",
+     "172475_p051_c03",
+     "172475_p051_c04",
+     "172475_p025_c03"
+    ]
+   }
+  },
+  {
+   "id": "q092",
+   "style": "luật",
+   "question": "Trách nhiệm của chủ đầu tư dự án xây dựng đường bộ trong việc công bố bản vẽ sơ đồ và vị trí mốc lộ giới hành lang an toàn đường bộ được quy định như thế nào",
+   "original": "Chủ đầu tư dự án xây dựng đường bộ có trách nhiệm công bố bản vẽ sơ đồ và vị trí mốc lộ giới hành lang an toàn ở đâu?",
+   "gold": "173895_p020_c13",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p020_c13",
+     "172475_p015_c05",
+     "173895_p020_c12",
+     "173895_p020_c06",
+     "173895_p069_c01"
+    ],
+    "vector": [
+     "173895_p020_c13",
+     "172475_p015_c05",
+     "172475_p025_c04",
+     "173895_p020_c12",
+     "173895_p023_c04"
+    ],
+    "rrf": [
+     "173895_p020_c13",
+     "172475_p015_c05",
+     "173895_p020_c12",
+     "172475_p023_c09",
+     "173895_p069_c01"
+    ],
+    "rerank": [
+     "172475_p015_c05",
+     "173895_p020_c13",
+     "173895_p015_c02",
+     "172475_p027_c03",
+     "172475_p025_c04"
+    ]
+   }
+  },
+  {
+   "id": "q093",
+   "style": "đời thường",
+   "question": "nghĩa vụ nộp phí sử dụng đường bộ đối với xe ô tô thanh lý phát mại từ thời điểm nào và hồ sơ kiểm định an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới",
+   "original": "Mua xe thanh lý hoặc phát mại thì chủ xe mới bắt đầu phải đóng phí đường bộ từ khi nào và cần giấy tờ gì khi đăng kiểm?",
+   "gold": "165031_p004_c06",
+   "ranks": {
+    "bm25": {
+     "article": 5,
+     "chunk": 5
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p083_c03",
+     "166844_p004_c02",
+     "170620_p043_c01",
+     "170620_p042_c07",
+     "165031_p004_c06"
+    ],
+    "vector": [
+     "165031_p004_c06",
+     "165031_p004_c05",
+     "165031_p006_c24",
+     "165031_p006_c20",
+     "165031_p004_c03"
+    ],
+    "rrf": [
+     "165031_p004_c06",
+     "165031_p004_c05",
+     "165031_p004_c02",
+     "165031_p004_c01",
+     "172475_p083_c03"
+    ],
+    "rerank": [
+     "165031_p004_c06",
+     "165031_p004_c02",
+     "165031_p004_c01",
+     "165031_p004_c05",
+     "165031_p004_c04"
+    ]
+   }
+  },
+  {
+   "id": "q094",
+   "style": "luật",
+   "question": "Quyền hạn của Cảnh sát giao thông trong việc kiểm soát hàng hóa và số người trên phương tiện giao thông đường bộ khi thực hiện tuần tra, kiểm soát theo quy định của pháp luật.",
+   "original": "Cảnh sát giao thông khi tuần tra kiểm soát có những quyền hạn gì về việc kiểm tra hàng hóa và số lượng người trên xe?",
+   "gold": "163057_p012_c05",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p008_c01",
+     "170620_p065_c07",
+     "170620_p065_c03",
+     "163057_p008_c06",
+     "170620_p065_c04"
+    ],
+    "vector": [
+     "163057_p008_c01",
+     "163057_p008_c02",
+     "170620_p065_c07",
+     "163057_p008_c05",
+     "163057_p008_c06"
+    ],
+    "rrf": [
+     "163057_p008_c01",
+     "170620_p065_c07",
+     "163057_p008_c02",
+     "163057_p008_c06",
+     "170620_p065_c04"
+    ],
+    "rerank": [
+     "163057_p008_c01",
+     "170620_p065_c07",
+     "163057_p008_c03",
+     "170620_p065_c04",
+     "170620_p065_c03"
+    ]
+   }
+  },
+  {
+   "id": "q095",
+   "style": "đời thường",
+   "question": "Người điều khiển phương tiện tham gia giao thông phải chấp hành hiệu lệnh và chỉ dẫn của người điều khiển giao thông khi có ùn tắc giao thông theo quy định của pháp luật.",
+   "original": "Cảnh sát giao thông làm nhiệm vụ điều tiết khi có ùn tắc cần tuân thủ yêu cầu gì?",
+   "gold": "174890_p017_c01",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 6,
+     "chunk": 6
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p072_c02",
+     "170620_p065_c07",
+     "173920_p010_c01",
+     "174890_p019_c02",
+     "170620_p011_c03"
+    ],
+    "vector": [
+     "170620_p072_c02",
+     "170620_p018_c03",
+     "170620_p012_c02",
+     "170620_p080_c04",
+     "170620_p080_c01"
+    ],
+    "rrf": [
+     "170620_p072_c02",
+     "174932_p019_c02",
+     "163057_p017_c05",
+     "174932_p013_c05",
+     "170620_p003_c04"
+    ],
+    "rerank": [
+     "170620_p072_c02",
+     "170620_p072_c01",
+     "170620_p003_c04",
+     "173920_p009_c04",
+     "163057_p017_c05"
+    ]
+   }
+  },
+  {
+   "id": "q096",
+   "style": "luật",
+   "question": "Thời gian học lý thuyết tối thiểu đối với chương trình đào tạo lái xe các hạng A1, A, B1 là bao nhiêu giờ theo quy định pháp luật hiện hành?",
+   "original": "Thời lượng học lý thuyết tối thiểu khi học lái xe các hạng A1, A và B1 là bao nhiêu giờ?",
+   "gold": "179201_p005_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 4,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179201_p005_c01",
+     "179201_p005_c09",
+     "179201_p004_c01",
+     "179201_p005_c05",
+     "179201_p005_c03"
+    ],
+    "vector": [
+     "173738_p044_c11",
+     "179201_p006_c06",
+     "173738_p044_c05",
+     "179201_p005_c05",
+     "179201_p006_c05"
+    ],
+    "rrf": [
+     "179201_p005_c05",
+     "179201_p006_c06",
+     "179201_p006_c08",
+     "173738_p044_c02",
+     "179201_p006_c09"
+    ],
+    "rerank": [
+     "179201_p005_c01",
+     "179201_p005_c04",
+     "179201_p005_c03",
+     "173738_p044_c11",
+     "179201_p006_c01"
+    ]
+   }
+  },
+  {
+   "id": "q097",
+   "style": "đời thường",
+   "question": "thiết bị lắp đặt tại trạm thu phí đường bộ phải đáp ứng các yêu cầu kỹ thuật để nhận diện phương tiện giao thông đường bộ và tính toán mức thu phí dịch vụ sử dụng đường bộ",
+   "original": "Các thiết bị lắp ở trạm thu phí phải làm gì để biết xe nào đang qua và tính tiền?",
+   "gold": "172771_p010_c01",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p015_c02",
+     "172771_p015_c01",
+     "172771_p020_c03",
+     "172771_p015_c07",
+     "172771_p020_c02"
+    ],
+    "vector": [
+     "172771_p010_c01",
+     "172771_p010_c02",
+     "172475_p023_c07",
+     "174961_p028_c01",
+     "174961_p017_c03"
+    ],
+    "rrf": [
+     "172771_p015_c01",
+     "172771_p020_c03",
+     "172771_p010_c01",
+     "172772_p003_c03",
+     "172771_p015_c07"
+    ],
+    "rerank": [
+     "172771_p010_c01",
+     "172771_p020_c03",
+     "172772_p003_c03",
+     "172771_p015_c02",
+     "172771_p003_c11"
+    ]
+   }
+  },
+  {
+   "id": "q098",
+   "style": "luật",
+   "question": "đơn vị vận hành thu phí có trách nhiệm thực hiện đối soát số liệu và quyết toán năm như thế nào",
+   "original": "Đơn vị vận hành thu phí cao tốc có trách nhiệm đối soát số liệu và quyết toán năm ra sao?",
+   "gold": "172772_p012_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172772_p012_c05",
+     "172772_p012_c07",
+     "172772_p012_c06",
+     "172771_p016_c01",
+     "172771_p021_c03"
+    ],
+    "vector": [
+     "172772_p012_c05",
+     "172772_p012_c07",
+     "172772_p012_c02",
+     "172772_p012_c09",
+     "172771_p016_c02"
+    ],
+    "rrf": [
+     "172772_p012_c05",
+     "172772_p012_c07",
+     "172771_p016_c01",
+     "172772_p012_c02",
+     "172772_p012_c09"
+    ],
+    "rerank": [
+     "172772_p012_c05",
+     "172772_p012_c07",
+     "172772_p012_c06",
+     "172771_p021_c03",
+     "172771_p016_c03"
+    ]
+   }
+  },
+  {
+   "id": "q099",
+   "style": "đời thường",
+   "question": "Hành vi chăn dắt súc vật ở mái đường hoặc đốt lửa dưới gầm cầu bị xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ như thế nào",
+   "original": "Dắt bò thả rông ở mái đường hoặc đốt lửa dưới gầm cầu bị phạt tiền bao nhiêu?",
+   "gold": "185666_p007_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "185666_p007_c02",
+     "173920_p001_c02",
+     "173920_p052_c01",
+     "173920_p004_c01",
+     "173920_p046_c01"
+    ],
+    "vector": [
+     "185666_p007_c02",
+     "173920_p012_c07",
+     "173920_p012_c06",
+     "173920_p012_c02",
+     "170620_p009_c26"
+    ],
+    "rrf": [
+     "185666_p007_c02",
+     "173920_p001_c02",
+     "173920_p012_c07",
+     "173920_p052_c01",
+     "173920_p012_c06"
+    ],
+    "rerank": [
+     "185666_p007_c02",
+     "173920_p003_c01",
+     "173920_p004_c01",
+     "173920_p001_c01",
+     "173920_p012_c12"
+    ]
+   }
+  },
+  {
+   "id": "q100",
+   "style": "đời thường",
+   "question": "Quy định về chiều cao tĩnh không tối thiểu của đường dây điện giăng ngang qua đường bộ được tính thế nào theo Luật Trật tự, an toàn giao thông đường bộ",
+   "original": "Khoảng cách tối thiểu từ mặt đường lên đường dây điện giăng ngang qua đường được tính thế nào?",
+   "gold": "172475_p017_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p017_c05",
+     "172475_p084_c07",
+     "172475_p017_c02",
+     "172475_p017_c01",
+     "179198_p016_c06"
+    ],
+    "vector": [
+     "172475_p017_c05",
+     "172475_p084_c06",
+     "172475_p084_c07",
+     "173895_p012_c01",
+     "172475_p017_c06"
+    ],
+    "rrf": [
+     "172475_p017_c05",
+     "172475_p084_c07",
+     "172475_p017_c02",
+     "172475_p017_c04",
+     "172475_p019_c04"
+    ],
+    "rerank": [
+     "172475_p084_c07",
+     "172475_p017_c05",
+     "172475_p017_c08",
+     "172475_p017_c02",
+     "172475_p017_c04"
+    ]
+   }
+  },
+  {
+   "id": "q101",
+   "style": "luật",
+   "question": "Cảnh sát giao thông có trách nhiệm gì trong việc quản lý đèn tín hiệu giao thông",
+   "original": "Cảnh sát giao thông có trách nhiệm gì trong việc quản lý đèn tín hiệu giao thông?",
+   "gold": "174890_p009_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174890_p009_c02",
+     "174890_p024_c02",
+     "173895_p024_c04",
+     "174890_p024_c01",
+     "174890_p009_c01"
+    ],
+    "vector": [
+     "174890_p009_c02",
+     "174890_p024_c01",
+     "163057_p033_c01",
+     "163057_p033_c03",
+     "174932_p033_c01"
+    ],
+    "rrf": [
+     "174890_p009_c02",
+     "174890_p024_c01",
+     "163057_p033_c01",
+     "174932_p030_c01",
+     "174890_p005_c06"
+    ],
+    "rerank": [
+     "174890_p009_c02",
+     "174890_p014_c02",
+     "174890_p024_c01",
+     "174890_p013_c04",
+     "174890_p013_c03"
+    ]
+   }
+  },
+  {
+   "id": "q102",
+   "style": "đời thường",
+   "question": "Điều kiện, thủ tục đổi thẻ sát hạch viên",
+   "original": "Khi nào thì thẻ sát hạch viên được làm thủ tục đổi mới?",
+   "gold": "175618_p008_c09",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 4
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p061_c05",
+     "175618_p008_c10",
+     "175618_p008_c08",
+     "175618_p008_c09",
+     "175618_p008_c11"
+    ],
+    "vector": [
+     "175618_p008_c09",
+     "175618_p008_c01",
+     "173738_p048_c01",
+     "175618_p023_c01",
+     "175618_p008_c08"
+    ],
+    "rrf": [
+     "175618_p008_c09",
+     "175618_p008_c08",
+     "175618_p008_c10",
+     "175618_p008_c01",
+     "175618_p007_c01"
+    ],
+    "rerank": [
+     "175618_p008_c09",
+     "175618_p008_c08",
+     "175618_p008_c11",
+     "175618_p008_c10",
+     "175618_p007_c01"
+    ]
+   }
+  },
+  {
+   "id": "q103",
+   "style": "luật",
+   "question": "Xe ô tô kinh doanh vận tải chở học sinh mầm non, tiểu học phải có màu sơn bên ngoài thân xe là màu gì",
+   "original": "Xe ô tô chuyên chở học sinh mầm non bắt buộc phải sơn màu gì bên ngoài thân xe?",
+   "gold": "174961_p030_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174961_p030_c01",
+     "173920_p027_c04",
+     "173920_p026_c10",
+     "174961_p030_c02",
+     "170620_p046_c01"
+    ],
+    "vector": [
+     "174961_p030_c01",
+     "174961_p030_c02",
+     "173920_p027_c04",
+     "173920_p026_c10",
+     "174961_p001_c06"
+    ],
+    "rrf": [
+     "174961_p030_c01",
+     "173920_p027_c04",
+     "174961_p030_c02",
+     "173920_p026_c10",
+     "170620_p046_c01"
+    ],
+    "rerank": [
+     "174961_p030_c01",
+     "170620_p046_c01",
+     "173920_p026_c10",
+     "173920_p027_c04",
+     "174961_p030_c02"
+    ]
+   }
+  },
+  {
+   "id": "q104",
+   "style": "đời thường",
+   "question": "Cơ sở khám bệnh, chữa bệnh có trạm cấp cứu giao thông trên đường cao tốc có trách nhiệm báo cáo cơ quan nào về hoạt động cấp cứu người bị nạn?",
+   "original": "Cơ sở y tế có trạm cấp cứu cao tốc phải báo cáo hoạt động cứu nạn cho cơ quan nào?",
+   "gold": "144830_p005_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "144830_p005_c02",
+     "144830_p003_c02",
+     "144830_p003_c01",
+     "144830_p003_c03",
+     "144830_p004_c01"
+    ],
+    "vector": [
+     "144830_p005_c02",
+     "144830_p010_c03",
+     "144830_p005_c01",
+     "144830_p010_c02",
+     "144830_p006_c01"
+    ],
+    "rrf": [
+     "144830_p005_c02",
+     "144830_p003_c02",
+     "144830_p005_c01",
+     "144830_p004_c01",
+     "144830_p006_c01"
+    ],
+    "rerank": [
+     "144830_p005_c02",
+     "170620_p081_c03",
+     "171712_p010_c03",
+     "144830_p003_c02",
+     "144830_p004_c01"
+    ]
+   }
+  },
+  {
+   "id": "q105",
+   "style": "luật",
+   "question": "cơ sở đào tạo lái xe, trung tâm sát hạch lái xe phải lưu trữ những loại hồ sơ, dữ liệu gì sau mỗi kỳ sát hạch",
+   "original": "Trung tâm sát hạch lái xe bắt buộc phải lưu trữ những loại hồ sơ, dữ liệu gì sau mỗi kỳ thi?",
+   "gold": "175618_p017_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 5
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "175618_p017_c02",
+     "173920_p039_c11",
+     "175618_p009_c06",
+     "175618_p017_c01",
+     "175618_p017_c03"
+    ],
+    "vector": [
+     "175618_p017_c03",
+     "175618_p017_c02",
+     "175618_p017_c01",
+     "179201_p015_c02",
+     "173738_p037_c03"
+    ],
+    "rrf": [
+     "175618_p017_c02",
+     "175618_p017_c03",
+     "175618_p017_c01",
+     "173920_p039_c11",
+     "175618_p032_c02"
+    ],
+    "rerank": [
+     "175618_p017_c03",
+     "175618_p017_c01",
+     "175618_p017_c02",
+     "173920_p039_c05",
+     "179201_p015_c01"
+    ]
+   }
+  },
+  {
+   "id": "q106",
+   "style": "luật",
+   "question": "Doanh nghiệp bảo hiểm có trách nhiệm phối hợp với cơ quan Công an bố trí phương tiện cứu hộ trong trường hợp nào",
+   "original": "Doanh nghiệp bảo hiểm có trách nhiệm phối hợp với cơ quan Công an bố trí phương tiện cứu hộ trong trường hợp nào?",
+   "gold": "170620_p082_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p082_c03",
+     "170620_p082_c01",
+     "170620_p081_c05",
+     "174961_p011_c11",
+     "170620_p087_c07"
+    ],
+    "vector": [
+     "170620_p082_c03",
+     "170620_p081_c05",
+     "170620_p082_c01",
+     "170620_p082_c05",
+     "172475_p079_c02"
+    ],
+    "rrf": [
+     "170620_p082_c03",
+     "170620_p082_c01",
+     "170620_p081_c05",
+     "172475_p079_c02",
+     "170620_p082_c05"
+    ],
+    "rerank": [
+     "170620_p082_c03",
+     "170620_p082_c01",
+     "170620_p081_c05",
+     "170620_p082_c05",
+     "170620_p080_c03"
+    ]
+   }
+  },
+  {
+   "id": "q107",
+   "style": "luật",
+   "question": "trả lại giấy tờ đã tước, giấy tờ bị tạm giữ khi hết thời hạn tước, tạm giữ",
+   "original": "Người có thẩm quyền xử phạt trả lại giấy tờ bị tạm giữ hoặc tước qua hình thức nào khi hết thời hạn?",
+   "gold": "169924_p001_c16",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 3
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p023_c09",
+     "163057_p027_c05",
+     "169924_p001_c16",
+     "169924_p001_c15",
+     "174932_p023_c05"
+    ],
+    "vector": [
+     "174932_p023_c09",
+     "169924_p001_c16",
+     "174932_p023_c05",
+     "169924_p001_c14",
+     "173920_p048_c04"
+    ],
+    "rrf": [
+     "174932_p023_c09",
+     "169924_p001_c16",
+     "174932_p023_c05",
+     "169924_p001_c14",
+     "173920_p048_c04"
+    ],
+    "rerank": [
+     "174932_p023_c09",
+     "169924_p001_c16",
+     "169924_p001_c15",
+     "163057_p027_c05",
+     "174932_p023_c05"
+    ]
+   }
+  },
+  {
+   "id": "q108",
+   "style": "luật",
+   "question": "giấy phép lái xe hạng D1 điều khiển các loại xe ô tô chở người từ trên 8 đến 29 chỗ ngồi kể cả chỗ cho người lái",
+   "original": "Giấy phép lái xe hạng D1 được điều khiển các loại xe ô tô chở người tối đa bao nhiêu chỗ ngồi?",
+   "gold": "170620_p057_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p057_c03",
+     "170620_p089_c04",
+     "170620_p057_c04",
+     "170620_p089_c03",
+     "170620_p059_c01"
+    ],
+    "vector": [
+     "170620_p057_c03",
+     "170620_p057_c05",
+     "170620_p057_c01",
+     "170620_p057_c04",
+     "170620_p089_c03"
+    ],
+    "rrf": [
+     "170620_p057_c03",
+     "170620_p057_c04",
+     "170620_p089_c04",
+     "170620_p057_c05",
+     "170620_p057_c01"
+    ],
+    "rerank": [
+     "170620_p057_c03",
+     "170620_p089_c04",
+     "170620_p057_c04",
+     "170620_p059_c01",
+     "173920_p020_c09"
+    ]
+   }
+  },
+  {
+   "id": "q109",
+   "style": "đời thường",
+   "question": "Người khuyết tật khi khám sức khỏe để cấp giấy phép lái xe các hạng A1, B được miễn khám chuyên khoa nào",
+   "original": "Người khuyết tật khi đi khám sức khỏe để lấy bằng lái xe hạng A1 hoặc B thì được miễn khám chuyên khoa nào?",
+   "gold": "171712_p002_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "171712_p002_c05",
+     "171712_p012_c10",
+     "171712_p002_c03",
+     "171712_p009_c05",
+     "170620_p057_c06"
+    ],
+    "vector": [
+     "171712_p002_c05",
+     "179201_p011_c01",
+     "171712_p012_c10",
+     "171712_p002_c04",
+     "170620_p057_c06"
+    ],
+    "rrf": [
+     "171712_p002_c05",
+     "171712_p012_c10",
+     "179201_p011_c01",
+     "170620_p057_c06",
+     "171712_p009_c05"
+    ],
+    "rerank": [
+     "171712_p002_c05",
+     "171712_p012_c10",
+     "170620_p057_c06",
+     "171712_p002_c03",
+     "179201_p011_c01"
+    ]
+   }
+  },
+  {
+   "id": "q110",
+   "style": "luật",
+   "question": "Trong thời hạn bao nhiêu ngày kể từ ngày phát hiện hành vi vi phạm hành chính thôngancách phương tiện thiết bị kỹ thuật nghiệp vụ, cơ quan công an phải xác định thông tin chủ phương tiện",
+   "original": "Trong thời hạn bao nhiêu ngày kể từ khi phát hiện vi phạm qua camera phạt nguội thì cơ quan công an phải xác định thông tin chủ phương tiện?",
+   "gold": "163057_p028_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 5,
+     "chunk": 5
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p028_c01",
+     "174932_p024_c01",
+     "163057_p028_c08",
+     "185666_p020_c03",
+     "174932_p024_c09"
+    ],
+    "vector": [
+     "163057_p029_c06",
+     "174932_p025_c07",
+     "174932_p025_c06",
+     "163057_p029_c05",
+     "163057_p028_c01"
+    ],
+    "rrf": [
+     "163057_p028_c01",
+     "174932_p024_c01",
+     "163057_p029_c06",
+     "174932_p025_c07",
+     "163057_p019_c02"
+    ],
+    "rerank": [
+     "174932_p024_c01",
+     "163057_p028_c01",
+     "185666_p020_c03",
+     "174932_p024_c09",
+     "163057_p028_c08"
+    ]
+   }
+  },
+  {
+   "id": "q111",
+   "style": "đời thường",
+   "question": "Vị trí đứng của Cảnh sát giao thông để kiểm soát khi đã ra hiệu lệnh dừng phương tiện tham gia giao thông đường bộ",
+   "original": "Khi đã đánh lái dừng xe theo hiệu lệnh, cảnh sát giao thông sẽ đứng ở vị trí nào để kiểm soát?",
+   "gold": "163057_p018_c01",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "170620_p066_c01",
+     "163057_p017_c05",
+     "174932_p013_c05"
+    ],
+    "vector": [
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "174932_p013_c04",
+     "163057_p017_c04",
+     "174932_p012_c01"
+    ],
+    "rrf": [
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "174932_p013_c04",
+     "163057_p017_c04",
+     "174932_p012_c01"
+    ],
+    "rerank": [
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "174932_p014_c01",
+     "163057_p018_c01",
+     "174932_p013_c04"
+    ]
+   }
+  },
+  {
+   "id": "q112",
+   "style": "đời thường",
+   "question": "yêu cầu thiết kế dự án đầu tư xây dựng đường bộ đối với công trình phòng, chống thiên tai và thích ứng với biến đổi khí hậu",
+   "original": "Các dự án làm đường bộ phải đáp ứng yêu cầu gì về thiết kế để chống chịu thiên tai và biến đổi khí hậu?",
+   "gold": "172475_p038_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p038_c01",
+     "172475_p028_c05",
+     "172475_p038_c02",
+     "173895_p032_c03",
+     "172475_p004_c01"
+    ],
+    "vector": [
+     "172475_p038_c01",
+     "172475_p028_c05",
+     "173895_p023_c02",
+     "173895_p023_c01",
+     "173895_p027_c03"
+    ],
+    "rrf": [
+     "172475_p038_c01",
+     "172475_p028_c05",
+     "173895_p023_c01",
+     "173895_p023_c02",
+     "173895_p023_c03"
+    ],
+    "rerank": [
+     "172475_p038_c01",
+     "172475_p028_c05",
+     "173895_p023_c01",
+     "172475_p004_c01",
+     "173895_p023_c02"
+    ]
+   }
+  },
+  {
+   "id": "q113",
+   "style": "luật",
+   "question": "Các trường hợp bị tước quyền sử dụng giấy phép lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ theo quy định pháp luật.",
+   "original": "Người lái xe ô tô chở hàng siêu trường siêu trọng vi phạm ngoài bị phạt tiền và trừ điểm bằng lái thì còn bị thu hồi giấy phép lưu hành trong trường hợp nào?",
+   "gold": "173920_p022_c05",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p001_c01",
+     "179198_p032_c02",
+     "179198_p002_c01",
+     "179198_p024_c01",
+     "179198_p022_c09"
+    ],
+    "vector": [
+     "179198_p022_c01",
+     "179198_p022_c04",
+     "170620_p052_c03",
+     "170620_p052_c07",
+     "179198_p022_c09"
+    ],
+    "rrf": [
+     "179198_p022_c09",
+     "179198_p022_c01",
+     "179198_p002_c01",
+     "179198_p001_c01",
+     "170620_p052_c07"
+    ],
+    "rerank": [
+     "179198_p022_c01",
+     "170620_p052_c03",
+     "170620_p052_c07",
+     "179198_p022_c02",
+     "179198_p022_c08"
+    ]
+   }
+  },
+  {
+   "id": "q114",
+   "style": "luật",
+   "question": "Căn cứ xác định chi phí dịch vụ thanh toán điện tử giao thông đường bộ đối với nhà cung cấp dịch vụ thanh toán là gì",
+   "original": "Chi phí dành cho nhà cung cấp dịch vụ thanh toán giao thông đường bộ được xác định dựa trên cơ sở nào?",
+   "gold": "172771_p024_c02",
+   "ranks": {
+    "bm25": {
+     "article": 9,
+     "chunk": 9
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 4
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p009_c02",
+     "172771_p012_c06",
+     "172771_p032_c01",
+     "172771_p020_c02",
+     "172771_p009_c01"
+    ],
+    "vector": [
+     "172771_p024_c02",
+     "172771_p024_c01",
+     "172771_p008_c04",
+     "172771_p009_c02",
+     "172771_p019_c01"
+    ],
+    "rrf": [
+     "172771_p009_c02",
+     "172771_p024_c02",
+     "172771_p020_c02",
+     "172771_p009_c01",
+     "172771_p024_c01"
+    ],
+    "rerank": [
+     "172771_p003_c08",
+     "172771_p003_c07",
+     "172771_p020_c02",
+     "172771_p024_c02",
+     "172772_p012_c06"
+    ]
+   }
+  },
+  {
+   "id": "q115",
+   "style": "đời thường",
+   "question": "Xây dựng công trình thiết hạ tầng kỹ thuật trong khu vực bảo vệ kết cấu hạ tầng giao thông đường bộ có cần phải xin giấy phép thi công không",
+   "original": "Muốn xây dựng công trình trong khu vực bảo vệ kết cấu hạ tầng đường bộ thì có cần phải xin giấy phép chấp thuận không?",
+   "gold": "172475_p019_c03",
+   "ranks": {
+    "bm25": {
+     "article": 4,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 10
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p018_c07",
+     "173895_p018_c01",
+     "173895_p017_c01",
+     "172475_p019_c02",
+     "173895_p014_c03"
+    ],
+    "vector": [
+     "172475_p032_c03",
+     "172475_p032_c02",
+     "172475_p032_c05",
+     "172475_p033_c01",
+     "172475_p032_c06"
+    ],
+    "rrf": [
+     "173895_p014_c01",
+     "172475_p019_c02",
+     "173895_p018_c07",
+     "172475_p019_c03",
+     "172475_p019_c01"
+    ],
+    "rerank": [
+     "173895_p018_c07",
+     "173895_p017_c04",
+     "172475_p032_c03",
+     "172475_p019_c01",
+     "173895_p018_c06"
+    ]
+   }
+  },
+  {
+   "id": "q116",
+   "style": "luật",
+   "question": "Thẩm quyền áp dụng các biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính của lực lượng Cảnh sát giao thông thuộc về ai",
+   "original": "Thẩm quyền áp dụng các biện pháp ngăn chặn vi phạm hành chính trong lực lượng cảnh sát giao thông thuộc về ai?",
+   "gold": "163057_p021_c01",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p017_c01",
+     "163057_p021_c01",
+     "163057_p008_c02",
+     "174890_p005_c04",
+     "174932_p017_c08"
+    ],
+    "vector": [
+     "174932_p017_c01",
+     "163057_p021_c01",
+     "163057_p019_c01",
+     "174932_p015_c01",
+     "174932_p030_c05"
+    ],
+    "rrf": [
+     "174932_p017_c01",
+     "163057_p021_c01",
+     "163057_p021_c03",
+     "174890_p005_c04",
+     "174932_p017_c03"
+    ],
+    "rerank": [
+     "174932_p017_c01",
+     "163057_p021_c01",
+     "163057_p008_c02",
+     "174890_p005_c04",
+     "163057_p021_c03"
+    ]
+   }
+  },
+  {
+   "id": "q117",
+   "style": "đời thường",
+   "question": "Trách nhiệm của đơn vị quản lý đường bộ trong việc bàn giao, phối hợp quản lý, vận hành hệ thống đèn tín hiệu giao thông với lực lượng Cảnh sát giao thông theo quy định pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Đơn vị quản lý đường bộ có trách nhiệm bàn giao đèn tín hiệu giao thông cho lực lượng cảnh sát giao thông như thế nào?",
+   "gold": "173895_p024_c04",
+   "ranks": {
+    "bm25": {
+     "article": 4,
+     "chunk": 4
+    },
+    "vector": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rrf": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rerank": {
+     "article": 3,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174890_p009_c02",
+     "174890_p009_c03",
+     "174890_p009_c01",
+     "173895_p024_c04",
+     "174890_p011_c03"
+    ],
+    "vector": [
+     "174890_p009_c02",
+     "174890_p009_c03",
+     "174890_p009_c01",
+     "173895_p024_c04",
+     "174890_p024_c01"
+    ],
+    "rrf": [
+     "174890_p009_c02",
+     "174890_p009_c03",
+     "174890_p009_c01",
+     "173895_p024_c04",
+     "174932_p005_c03"
+    ],
+    "rerank": [
+     "174890_p009_c02",
+     "174890_p009_c03",
+     "173895_p024_c04",
+     "174890_p011_c03",
+     "174890_p009_c01"
+    ]
+   }
+  },
+  {
+   "id": "q118",
+   "style": "luật",
+   "question": "Các trường hợp được xác định là sự cố, tai nạn giao thông hoặc tình huống đột xuất gây cản trở giao thông trên đường bộ theo quy định pháp luật hiện hành.",
+   "original": "Những tình huống nào trên đường bộ được định nghĩa là sự cố đột xuất gây mất trật tự an toàn giao thông?",
+   "gold": "170620_p076_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p076_c01",
+     "170620_p076_c02",
+     "170620_p076_c03",
+     "170620_p069_c01",
+     "170620_p069_c02"
+    ],
+    "vector": [
+     "170620_p076_c01",
+     "170620_p076_c02",
+     "170620_p076_c03",
+     "174890_p020_c01",
+     "170620_p078_c01"
+    ],
+    "rrf": [
+     "170620_p076_c01",
+     "170620_p076_c02",
+     "170620_p076_c03",
+     "174890_p020_c02",
+     "174932_p019_c01"
+    ],
+    "rerank": [
+     "170620_p076_c01",
+     "174890_p020_c02",
+     "170620_p076_c03",
+     "170620_p076_c02",
+     "170620_p083_c01"
+    ]
+   }
+  },
+  {
+   "id": "q119",
+   "style": "đời thường",
+   "question": "Cơ sở đào tạo lái xe mô tô phải sử dụng những tài liệu, hồ sơ nào để quản lý công tác đào tạo lái xe theo quy định của pháp luật?",
+   "original": "Trung tâm dạy lái xe máy các hạng cần dùng những tài liệu nào để quản lý đào tạo?",
+   "gold": "179201_p009_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179201_p009_c05",
+     "179201_p015_c01",
+     "179201_p005_c06",
+     "179201_p029_c01",
+     "179201_p030_c01"
+    ],
+    "vector": [
+     "179201_p015_c01",
+     "179201_p009_c03",
+     "179201_p009_c05",
+     "179201_p030_c09",
+     "179201_p015_c02"
+    ],
+    "rrf": [
+     "179201_p015_c01",
+     "179201_p009_c05",
+     "179201_p005_c06",
+     "179201_p030_c09",
+     "179201_p016_c06"
+    ],
+    "rerank": [
+     "179201_p009_c05",
+     "179201_p009_c06",
+     "179201_p015_c01",
+     "179201_p009_c03",
+     "179201_p005_c06"
+    ]
+   }
+  },
+  {
+   "id": "q120",
+   "style": "luật",
+   "question": "Mức xử phạt đối với hành vi điều khiển xe tham gia giao thông không có giấy đăng ký xe hoặc sử dụng giấy đăng ký xe đã hết hạn sử dụng theo quy định pháp luật.",
+   "original": "Chủ phương tiện đưa xe tham gia giao thông nhưng không có chứng nhận đăng ký xe hoặc đã hết hạn thì bị xử phạt ra sao?",
+   "gold": "173920_p032_c13",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 5
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 6,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p032_c13",
+     "173920_p016_c04",
+     "173920_p014_c02",
+     "173920_p032_c25",
+     "173920_p013_c04"
+    ],
+    "vector": [
+     "173920_p014_c02",
+     "173920_p013_c18",
+     "173920_p032_c25",
+     "173920_p032_c44",
+     "173920_p032_c13"
+    ],
+    "rrf": [
+     "173920_p014_c02",
+     "173920_p032_c13",
+     "173920_p032_c25",
+     "173920_p013_c04",
+     "173920_p013_c14"
+    ],
+    "rerank": [
+     "173920_p014_c02",
+     "173920_p013_c04",
+     "173920_p016_c03",
+     "173920_p018_c11",
+     "173920_p034_c03"
+    ]
+   }
+  },
+  {
+   "id": "q121",
+   "style": "luật",
+   "question": "Thủ tục trả lại giấy tờ bị tước quyền sử dụng hoặc tạm giữ đối với trường hợp thông tin giấy tờ đã được tích hợp trên ứng dụng định danh quốc gia theo quy định pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Thủ tục trả lại giấy tờ bị tước hoặc tạm giữ cho người vi phạm được thực hiện thế nào khi có trên ứng dụng định danh quốc gia?",
+   "gold": "174932_p023_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p023_c05",
+     "174932_p023_c09",
+     "169924_p001_c16",
+     "169924_p001_c14",
+     "174932_p017_c07"
+    ],
+    "vector": [
+     "174932_p023_c09",
+     "174932_p023_c05",
+     "169924_p001_c16",
+     "174932_p017_c07",
+     "169924_p001_c14"
+    ],
+    "rrf": [
+     "174932_p023_c05",
+     "174932_p023_c09",
+     "169924_p001_c16",
+     "169924_p001_c14",
+     "174932_p017_c07"
+    ],
+    "rerank": [
+     "169924_p001_c14",
+     "174932_p023_c05",
+     "169924_p001_c16",
+     "174932_p023_c09",
+     "169924_p001_c15"
+    ]
+   }
+  },
+  {
+   "id": "q122",
+   "style": "đời thường",
+   "question": "Việc bổ sung công trình phụ trợ và thiết bị an toàn giao thông trên đường bộ đang khai thác được quy định như thế nào?",
+   "original": "Đường bộ đang khai thác có cần bổ sung các công trình phụ trợ và thiết bị để bảo đảm an toàn giao thông không?",
+   "gold": "172475_p022_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p022_c03",
+     "173895_p025_c06",
+     "173895_p025_c05",
+     "172475_p032_c05",
+     "172475_p032_c07"
+    ],
+    "vector": [
+     "172475_p022_c03",
+     "172475_p022_c01",
+     "172475_p022_c02",
+     "173895_p029_c08",
+     "173895_p030_c08"
+    ],
+    "rrf": [
+     "172475_p022_c03",
+     "172475_p022_c01",
+     "172475_p035_c04",
+     "172475_p022_c02",
+     "173895_p034_c06"
+    ],
+    "rerank": [
+     "172475_p022_c03",
+     "173895_p034_c06",
+     "172475_p032_c07",
+     "172475_p022_c02",
+     "173895_p024_c01"
+    ]
+   }
+  },
+  {
+   "id": "q123",
+   "style": "luật",
+   "question": "Cảnh sát giao thông điều khiển phương tiện giao thông thực hiện hiệu lệnh dừng phương tiện giao thông cùng chiều như thế nào theo quy định pháp luật",
+   "original": "Cảnh sát giao thông đi xe phía sau muốn ra hiệu lệnh dừng xe cùng chiều thì phải làm gì?",
+   "gold": "163057_p017_c05",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 3
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p017_c05",
+     "174932_p013_c05",
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "163057_p017_c01"
+    ],
+    "vector": [
+     "163057_p017_c04",
+     "174932_p013_c04",
+     "163057_p017_c05",
+     "174932_p013_c05",
+     "163057_p017_c02"
+    ],
+    "rrf": [
+     "163057_p017_c05",
+     "174932_p013_c05",
+     "174932_p013_c02",
+     "163057_p017_c02",
+     "163057_p017_c04"
+    ],
+    "rerank": [
+     "174932_p013_c01",
+     "163057_p017_c01",
+     "163057_p017_c05",
+     "174932_p013_c05",
+     "163057_p017_c04"
+    ]
+   }
+  },
+  {
+   "id": "q124",
+   "style": "đời thường",
+   "question": "Trách nhiệm của doanh nghiệp kinh doanh vận tải trong việc quản lý xe ô tô tay lái bên phải của nước ngoài vào Việt Nam về bảo đảm an ninh, trật tự theo quy định pháp luật.",
+   "original": "Doanh nghiệp lữ hành quản lý xe ô tô tay lái bên phải của nước ngoài vào Việt Nam phải tuân thủ trách nhiệm gì về an ninh trật tự?",
+   "gold": "174961_p035_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 5,
+     "chunk": 7
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174961_p035_c03",
+     "174961_p033_c06",
+     "174961_p033_c05",
+     "174961_p033_c11",
+     "174961_p035_c01"
+    ],
+    "vector": [
+     "170620_p055_c04",
+     "170620_p055_c02",
+     "170620_p055_c03",
+     "170620_p055_c01",
+     "174961_p035_c02"
+    ],
+    "rrf": [
+     "174961_p035_c03",
+     "174961_p035_c02",
+     "170620_p055_c03",
+     "174961_p035_c05",
+     "170620_p055_c02"
+    ],
+    "rerank": [
+     "174961_p035_c03",
+     "170620_p055_c03",
+     "174961_p035_c01",
+     "174961_p035_c05",
+     "174961_p035_c02"
+    ]
+   }
+  },
+  {
+   "id": "q125",
+   "style": "luật",
+   "question": "Trình tự và nội dung kiểm định an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới được quy định như thế nào?",
+   "original": "Trình tự và các nội dung kiểm tra các điều kiện an toàn kỹ thuật của phương tiện cơ giới đường bộ được quy định ra sao?",
+   "gold": "174932_p008_c04",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 6,
+     "chunk": 6
+    },
+    "rerank": {
+     "article": 6,
+     "chunk": 6
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p083_c03",
+     "170620_p042_c07",
+     "170620_p042_c05",
+     "166844_p004_c02",
+     "170620_p043_c01"
+    ],
+    "vector": [
+     "170620_p042_c02",
+     "172475_p035_c08",
+     "174932_p008_c04",
+     "146222_p001_c06",
+     "170620_p042_c04"
+    ],
+    "rrf": [
+     "170620_p042_c02",
+     "170620_p042_c04",
+     "172475_p083_c03",
+     "170620_p042_c07",
+     "170620_p042_c01"
+    ],
+    "rerank": [
+     "170620_p042_c05",
+     "170620_p042_c07",
+     "170620_p041_c08",
+     "170620_p041_c07",
+     "170620_p042_c02"
+    ]
+   }
+  },
+  {
+   "id": "q126",
+   "style": "đời thường",
+   "question": "Xử phạt vi phạm hành chính đối với người điều khiển xe ô tô kinh doanh vận tải hành khách theo tuyến cố định không có lệnh vận chuyển hoặc đón, trả khách không đúng nơi quy định trong hợp đồng vận chuyển.",
+   "original": "Tài xế chạy xe khách tuyến cố định không mang theo lệnh vận chuyển hoặc đón khách sai điểm trong hợp đồng sẽ bị phạt như thế nào?",
+   "gold": "173920_p020_c08",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p020_c08",
+     "173920_p020_c07",
+     "173920_p026_c12",
+     "173920_p026_c02",
+     "173920_p020_c10"
+    ],
+    "vector": [
+     "173920_p020_c08",
+     "173920_p020_c04",
+     "185666_p010_c05",
+     "173920_p020_c13",
+     "185666_p010_c09"
+    ],
+    "rrf": [
+     "173920_p020_c08",
+     "173920_p020_c07",
+     "173920_p020_c04",
+     "173920_p026_c02",
+     "173920_p020_c10"
+    ],
+    "rerank": [
+     "173920_p020_c08",
+     "173920_p020_c05",
+     "173920_p020_c07",
+     "173920_p020_c06",
+     "185666_p010_c03"
+    ]
+   }
+  },
+  {
+   "id": "q127",
+   "style": "đời thường",
+   "question": "Người lái xe kinh doanh vận tải có quyền từ chối điều khiển phương tiện khi phát hiện phương tiện không bảo đảm an toàn kỹ thuật và bảo vệ môi trường hay không?",
+   "original": "Tài xế xe khách có được từ chối lái xe nếu phát hiện phương tiện không đảm bảo an toàn không?",
+   "gold": "172475_p059_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 4,
+     "chunk": 4
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p059_c02",
+     "172475_p063_c01",
+     "173920_p013_c06",
+     "173068_p003_c02",
+     "170620_p042_c03"
+    ],
+    "vector": [
+     "172475_p063_c01",
+     "173920_p032_c23",
+     "173920_p047_c15",
+     "172475_p059_c02",
+     "173920_p023_c06"
+    ],
+    "rrf": [
+     "172475_p063_c01",
+     "172475_p059_c02",
+     "173920_p032_c23",
+     "173920_p021_c03",
+     "173920_p013_c06"
+    ],
+    "rerank": [
+     "172475_p063_c01",
+     "172475_p059_c02",
+     "173920_p018_c05",
+     "173920_p013_c06",
+     "170620_p043_c01"
+    ]
+   }
+  },
+  {
+   "id": "q128",
+   "style": "luật",
+   "question": "Quy định về nhiệm vụ của Cảnh sát giao thông thực hiện tuần tra, kiểm soát công khai kết hợp với hóa trang trong công tác bảo đảm trật tự, an toàn giao thông đường bộ.",
+   "original": "Nhiệm vụ của lực lượng cảnh sát mặc thường phục tuần tra kết hợp hóa trang trên đường giao thông được quy định thế nào?",
+   "gold": "174932_p007_c05",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": null
+    },
+    "rerank": {
+     "article": 2,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p011_c02",
+     "174932_p007_c02",
+     "163057_p011_c03",
+     "163057_p011_c05",
+     "174932_p007_c04"
+    ],
+    "vector": [
+     "163057_p007_c05",
+     "163057_p007_c02",
+     "170620_p065_c04",
+     "163057_p007_c03",
+     "163057_p007_c07"
+    ],
+    "rrf": [
+     "163057_p007_c02",
+     "170620_p065_c04",
+     "174932_p007_c01",
+     "163057_p007_c06",
+     "163057_p033_c04"
+    ],
+    "rerank": [
+     "163057_p011_c01",
+     "174932_p007_c01",
+     "174932_p007_c02",
+     "163057_p011_c02",
+     "170620_p065_c04"
+    ]
+   }
+  },
+  {
+   "id": "q129",
+   "style": "đời thường",
+   "question": "Các trường hợp được đổi hoặc cấp lại giấy phép lái xe theo quy định của pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "original": "Những trường hợp nào thì bằng lái xe được làm thủ tục đổi hoặc cấp lại?",
+   "gold": "170620_p062_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p062_c04",
+     "175618_p020_c02",
+     "174888_p006_c01",
+     "170620_p003_c04",
+     "172475_p061_c03"
+    ],
+    "vector": [
+     "170620_p062_c02",
+     "175618_p020_c01",
+     "175618_p021_c02",
+     "175618_p020_c02",
+     "170620_p062_c01"
+    ],
+    "rrf": [
+     "175618_p020_c02",
+     "170620_p062_c04",
+     "170620_p062_c02",
+     "175618_p020_c01",
+     "174888_p006_c01"
+    ],
+    "rerank": [
+     "170620_p062_c04",
+     "170620_p062_c02",
+     "175618_p020_c02",
+     "175618_p021_c02",
+     "175618_p025_c02"
+    ]
+   }
+  },
+  {
+   "id": "q130",
+   "style": "luật",
+   "question": "Quy định về yêu cầu kỹ thuật đối với việc lắp đặt biển quảng cáo trong phạm vi bảo vệ kết cấu hạ tầng giao thông đường bộ về tầm nhìn và an toàn giao thông.",
+   "original": "Khi xây dựng và lắp đặt biển quảng cáo trong phạm vi bảo vệ đường bộ cần tuân thủ những yêu cầu kỹ thuật nào về tầm nhìn và an toàn?",
+   "gold": "172475_p018_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p018_c02",
+     "173895_p013_c02",
+     "173895_p013_c01",
+     "172475_p018_c03",
+     "172475_p018_c04"
+    ],
+    "vector": [
+     "173895_p013_c03",
+     "172475_p018_c02",
+     "172475_p018_c01",
+     "173895_p013_c01",
+     "173895_p013_c02"
+    ],
+    "rrf": [
+     "172475_p018_c02",
+     "173895_p013_c02",
+     "173895_p013_c01",
+     "172475_p018_c01",
+     "172475_p018_c03"
+    ],
+    "rerank": [
+     "172475_p018_c02",
+     "172475_p018_c01",
+     "173895_p013_c02",
+     "173895_p013_c01",
+     "172475_p018_c03"
+    ]
+   }
+  },
+  {
+   "id": "q131",
+   "style": "luật",
+   "question": "các trường hợp lực lượng khác trong Công an nhân dân được huy động phối hợp với Cảnh sát giao thông tuần tra, kiểm soát trật tự, an toàn giao thông đường bộ",
+   "original": "Trong trường hợp nào lực lượng khác trong Công an nhân dân được huy động phối hợp với Cảnh sát giao thông tuần tra?",
+   "gold": "174932_p028_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 4
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 5
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p028_c02",
+     "174932_p028_c04",
+     "174932_p028_c03",
+     "170620_p065_c03",
+     "174932_p029_c01"
+    ],
+    "vector": [
+     "174932_p028_c01",
+     "174932_p028_c03",
+     "174932_p028_c04",
+     "174932_p028_c02",
+     "163057_p035_c02"
+    ],
+    "rrf": [
+     "174932_p028_c02",
+     "174932_p028_c04",
+     "174932_p028_c03",
+     "174932_p028_c01",
+     "163057_p002_c03"
+    ],
+    "rerank": [
+     "174932_p028_c01",
+     "174932_p028_c03",
+     "170620_p065_c03",
+     "163057_p031_c01",
+     "174932_p028_c02"
+    ]
+   }
+  },
+  {
+   "id": "q132",
+   "style": "đời thường",
+   "question": "quy tắc nhường đường tại nơi đường giao nhau giữa đường không ưu tiên và đường ưu tiên",
+   "original": "Khi đi đến đoạn đường giao nhau giữa đường không ưu tiên và đường ưu tiên, tài xế phải nhường đường thế nào?",
+   "gold": "170620_p022_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p022_c02",
+     "173920_p006_c21",
+     "170620_p002_c04",
+     "173920_p007_c12",
+     "173920_p006_c20"
+    ],
+    "vector": [
+     "170620_p022_c02",
+     "170620_p022_c04",
+     "170620_p022_c03",
+     "170620_p017_c02",
+     "170620_p022_c01"
+    ],
+    "rrf": [
+     "170620_p022_c02",
+     "170620_p022_c04",
+     "170620_p022_c03",
+     "170620_p022_c01",
+     "170620_p002_c04"
+    ],
+    "rerank": [
+     "170620_p022_c02",
+     "173920_p006_c21",
+     "170620_p022_c01",
+     "173920_p007_c12",
+     "170620_p002_c04"
+    ]
+   }
+  },
+  {
+   "id": "q133",
+   "style": "luật",
+   "question": "thu hồi giấy phép hoạt động không thời hạn đối với cơ sở đào tạo lái xe, trung tâm sát hạch lái xe trường hợp sân tập lái xe mô tô",
+   "original": "Sân tập lái xe mô tô bị thu hồi giấy phép hoạt động không thời hạn trong những trường hợp vi phạm nào?",
+   "gold": "173738_p035_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173738_p035_c01",
+     "173738_p001_c01",
+     "173738_p063_c06",
+     "173738_p035_c02",
+     "173738_p063_c03"
+    ],
+    "vector": [
+     "173738_p021_c01",
+     "173738_p035_c01",
+     "173738_p035_c03",
+     "173738_p017_c04",
+     "173738_p035_c02"
+    ],
+    "rrf": [
+     "173738_p035_c01",
+     "173738_p035_c02",
+     "173738_p035_c03",
+     "173738_p031_c01",
+     "173738_p034_c02"
+    ],
+    "rerank": [
+     "173738_p035_c01",
+     "173738_p031_c01",
+     "173738_p035_c02",
+     "173738_p001_c01",
+     "173738_p021_c01"
+    ]
+   }
+  },
+  {
+   "id": "q134",
+   "style": "luật",
+   "question": "thủ tục tích hợp giấy phép lái xe",
+   "original": "Thủ tục và cách thức để người dân tích hợp chung giấy phép lái xe có thời hạn và không thời hạn được thực hiện ra sao?",
+   "gold": "175618_p018_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "175618_p018_c03",
+     "173920_p050_c02",
+     "175618_p021_c01",
+     "173738_p013_c03",
+     "175618_p019_c03"
+    ],
+    "vector": [
+     "175618_p018_c03",
+     "173920_p005_c07",
+     "173738_p044_c03",
+     "173920_p050_c02",
+     "173738_p049_c02"
+    ],
+    "rrf": [
+     "175618_p018_c03",
+     "173920_p050_c02",
+     "173920_p005_c07",
+     "175618_p021_c02",
+     "175618_p003_c03"
+    ],
+    "rerank": [
+     "175618_p018_c03",
+     "175618_p021_c07",
+     "175618_p024_c06",
+     "175618_p019_c01",
+     "175618_p021_c01"
+    ]
+   }
+  },
+  {
+   "id": "q135",
+   "style": "đời thường",
+   "question": "Phạt tiền đối với người điều khiển xe ô tô tải, máy kéo và các loại xe tương tự xe ô tô tải chở hàng vượt trọng tải (khối lượng hàng hóa) cho phép được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường trên 20% đến 50%",
+   "original": "Mức phạt tiền đối với tài xế điều khiển xe chở quá tải trọng cho phép của đường bộ từ trên 20% đến 50% là bao nhiêu?",
+   "gold": "173920_p034_c04",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": null,
+     "chunk": null
+    },
+    "rrf": {
+     "article": null,
+     "chunk": null
+    },
+    "rerank": {
+     "article": null,
+     "chunk": null
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173920_p021_c08",
+     "173920_p021_c10",
+     "173920_p021_c02",
+     "173920_p021_c11",
+     "173920_p021_c06"
+    ],
+    "vector": [
+     "173920_p021_c10",
+     "173920_p021_c08",
+     "173920_p021_c11",
+     "173920_p021_c02",
+     "173920_p021_c06"
+    ],
+    "rrf": [
+     "173920_p021_c08",
+     "173920_p021_c10",
+     "173920_p021_c02",
+     "173920_p021_c11",
+     "173920_p021_c06"
+    ],
+    "rerank": [
+     "173920_p021_c06",
+     "173920_p021_c08",
+     "173920_p021_c02",
+     "173920_p021_c11",
+     "173920_p021_c10"
+    ]
+   }
+  },
+  {
+   "id": "q136",
+   "style": "luật",
+   "question": "Thủ tục cấp chứng nhận đăng ký xe, biển số xe đối với xe cơ giới của cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan đại diện tổ chức quốc tế thuộc hệ thống Liên hợp quốc và thành viên của các cơ quan đó cần xuất trình giấy tờ gì",
+   "original": "Nhân viên cơ quan ngoại giao nước ngoài khi đăng ký xe cần xuất trình giấy tờ gì?",
+   "gold": "111475_p002_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 7,
+     "chunk": 7
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "111475_p002_c02",
+     "111475_p002_c03",
+     "170620_p036_c03",
+     "170620_p083_c02",
+     "174961_p036_c07"
+    ],
+    "vector": [
+     "170620_p039_c01",
+     "169924_p002_c08",
+     "170620_p039_c03",
+     "170620_p039_c02",
+     "169924_p002_c03"
+    ],
+    "rrf": [
+     "111475_p002_c03",
+     "170620_p039_c03",
+     "170620_p036_c03",
+     "169924_p002_c03",
+     "170620_p039_c02"
+    ],
+    "rerank": [
+     "111475_p002_c03",
+     "174961_p034_c03",
+     "111475_p002_c06",
+     "170620_p039_c01",
+     "173738_p019_c03"
+    ]
+   }
+  },
+  {
+   "id": "q137",
+   "style": "đời thường",
+   "question": "cơ quan có thẩm quyền cấp giấy phép lưu hành xe đối với phương tiện có điểm đi và điểm đến trong cùng một tỉnh",
+   "original": "Xin giấy phép lưu hành xe cho phương tiện có điểm đi và đến nằm trong cùng một tỉnh ở cơ quan nào?",
+   "gold": "179198_p024_c03",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "179198_p024_c03",
+     "179198_p025_c07",
+     "179198_p023_c03",
+     "179198_p024_c02",
+     "179198_p025_c05"
+    ],
+    "vector": [
+     "179198_p024_c03",
+     "179198_p024_c02",
+     "179198_p024_c01",
+     "179198_p025_c01",
+     "179198_p022_c03"
+    ],
+    "rrf": [
+     "179198_p024_c03",
+     "179198_p024_c02",
+     "179198_p025_c05",
+     "179198_p025_c01",
+     "179198_p024_c01"
+    ],
+    "rerank": [
+     "179198_p024_c03",
+     "179198_p025_c05",
+     "179198_p025_c06",
+     "179198_p024_c02",
+     "179198_p037_c06"
+    ]
+   }
+  },
+  {
+   "id": "q138",
+   "style": "đời thường",
+   "question": "Trách nhiệm bảo trì và quản lý đường chuyên dùng thuộc về ai",
+   "original": "Ai phải đảm bảo kinh phí bảo trì và quản lý đường chuyên dùng?",
+   "gold": "172475_p041_c06",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 5,
+     "chunk": 5
+    },
+    "rrf": {
+     "article": 3,
+     "chunk": 3
+    },
+    "rerank": {
+     "article": 8,
+     "chunk": 8
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p041_c06",
+     "172475_p008_c07",
+     "172475_p037_c06",
+     "172475_p027_c03",
+     "125142_p009_c09"
+    ],
+    "vector": [
+     "172475_p037_c06",
+     "172475_p008_c07",
+     "173895_p024_c05",
+     "172475_p025_c07",
+     "172475_p041_c06"
+    ],
+    "rrf": [
+     "172475_p037_c06",
+     "172475_p008_c07",
+     "172475_p041_c06",
+     "172475_p025_c07",
+     "173895_p024_c05"
+    ],
+    "rerank": [
+     "172475_p037_c06",
+     "172475_p008_c07",
+     "172475_p025_c07",
+     "125142_p001_c01",
+     "173895_p009_c03"
+    ]
+   }
+  },
+  {
+   "id": "q139",
+   "style": "đời thường",
+   "question": "Yêu cầu kỹ thuật đối với sân tập lái xe, cơ sở đào tạo lái xe, trung tâm sát hạch lái xe mô tô",
+   "original": "Sân tập lái để thi bằng lái xe máy thi lý thuyết trắc nghiệm trên giấy và thực hành chấm điểm trực tiếp cần đạt chuẩn kỹ thuật nào?",
+   "gold": "175618_p005_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 3
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "175618_p005_c02",
+     "179201_p008_c03",
+     "175618_p005_c01",
+     "173738_p032_c08",
+     "173738_p062_c03"
+    ],
+    "vector": [
+     "173738_p032_c08",
+     "175618_p005_c01",
+     "175618_p005_c02",
+     "173738_p032_c03",
+     "179201_p008_c03"
+    ],
+    "rrf": [
+     "175618_p005_c02",
+     "173738_p032_c08",
+     "175618_p005_c01",
+     "179201_p008_c03",
+     "173738_p032_c03"
+    ],
+    "rerank": [
+     "175618_p005_c01",
+     "175618_p005_c02",
+     "173738_p032_c03",
+     "173738_p061_c02",
+     "173738_p032_c08"
+    ]
+   }
+  },
+  {
+   "id": "q140",
+   "style": "đời thường",
+   "question": "Người điều khiển phương tiện có được xuất trình giấy tờ xe qua tài khoản định danh điện tử khi cơ quan có thẩm quyền kiểm tra không",
+   "original": "Tôi có thể xuất trình giấy tờ xe qua tài khoản định danh điện tử khi bị kiểm tra không?",
+   "gold": "170620_p056_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p056_c04",
+     "163057_p018_c05",
+     "173738_p013_c03",
+     "174932_p014_c04",
+     "163057_p018_c04"
+    ],
+    "vector": [
+     "163057_p018_c05",
+     "170620_p056_c04",
+     "173920_p048_c05",
+     "173920_p048_c06",
+     "174932_p014_c04"
+    ],
+    "rrf": [
+     "170620_p056_c04",
+     "163057_p018_c05",
+     "174932_p014_c04",
+     "173920_p048_c06",
+     "173920_p048_c05"
+    ],
+    "rerank": [
+     "170620_p056_c04",
+     "173920_p048_c05",
+     "163057_p018_c05",
+     "174932_p014_c04",
+     "169924_p001_c04"
+    ]
+   }
+  },
+  {
+   "id": "q141",
+   "style": "đời thường",
+   "question": "Trách nhiệm của các bộ, cơ quan ngang bộ trong việc kết nối, chia sẻ dữ liệu và thanh toán điện tử giao thông đường bộ",
+   "original": "Các bộ ngành có trách nhiệm gì trong việc thanh toán điện tử phí giao thông cho phương tiện?",
+   "gold": "172771_p030_c04",
+   "ranks": {
+    "bm25": {
+     "article": null,
+     "chunk": null
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 5
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 9
+    },
+    "rerank": {
+     "article": 4,
+     "chunk": 8
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172771_p029_c06",
+     "173895_p062_c02",
+     "172771_p012_c06",
+     "174961_p014_c01",
+     "173895_p062_c01"
+    ],
+    "vector": [
+     "172771_p030_c02",
+     "172771_p029_c03",
+     "172771_p029_c01",
+     "172771_p029_c06",
+     "172771_p030_c04"
+    ],
+    "rrf": [
+     "172771_p029_c06",
+     "172771_p030_c02",
+     "172771_p030_c03",
+     "173895_p062_c02",
+     "172771_p012_c06"
+    ],
+    "rerank": [
+     "173895_p062_c02",
+     "172771_p029_c06",
+     "174961_p015_c02",
+     "172771_p030_c03",
+     "172771_p030_c02"
+    ]
+   }
+  },
+  {
+   "id": "q142",
+   "style": "luật",
+   "question": "Đường nhánh nối vào đường chính có chức năng gì trong hoạt động giao thông đường bộ",
+   "original": "Đường nhánh nối vào đường chính phục vụ chức năng gì trong hệ thống giao thông?",
+   "gold": "172475_p009_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "172475_p009_c02",
+     "172475_p009_c03",
+     "173895_p030_c03",
+     "173895_p029_c08",
+     "173895_p030_c05"
+    ],
+    "vector": [
+     "172475_p009_c02",
+     "172475_p009_c03",
+     "172475_p009_c04",
+     "172475_p009_c01",
+     "173895_p028_c09"
+    ],
+    "rrf": [
+     "172475_p009_c02",
+     "172475_p009_c03",
+     "173895_p028_c09",
+     "173895_p027_c04",
+     "172475_p009_c01"
+    ],
+    "rerank": [
+     "172475_p009_c02",
+     "172475_p030_c03",
+     "172475_p009_c03",
+     "172475_p009_c01",
+     "173895_p030_c06"
+    ]
+   }
+  },
+  {
+   "id": "q143",
+   "style": "đời thường",
+   "question": "Xử phạt vi phạm quy định về không kê khai, công bố giá dịch vụ xe khách tại bến xe khách",
+   "original": "Bến xe khách không kê khai công bố thông tin giá dịch vụ ra vào bến bị quy định thế nào?",
+   "gold": "185666_p010_c06",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 2
+    }
+   },
+   "top5": {
+    "bm25": [
+     "185666_p010_c10",
+     "185666_p010_c06",
+     "172475_p072_c03",
+     "185666_p010_c09",
+     "185666_p010_c05"
+    ],
+    "vector": [
+     "185666_p010_c10",
+     "185666_p010_c06",
+     "185666_p010_c05",
+     "185666_p010_c09",
+     "185666_p010_c03"
+    ],
+    "rrf": [
+     "185666_p010_c10",
+     "185666_p010_c06",
+     "185666_p010_c05",
+     "185666_p010_c09",
+     "172475_p072_c03"
+    ],
+    "rerank": [
+     "185666_p010_c10",
+     "185666_p010_c06",
+     "185666_p010_c07",
+     "185666_p010_c05",
+     "185666_p010_c02"
+    ]
+   }
+  },
+  {
+   "id": "q144",
+   "style": "đời thường",
+   "question": "Khi nào thì Cảnh sát giao thông phải ghi ngay vào sổ kế hoạch và nhật ký tuần tra, kiểm soát giao thông",
+   "original": "Khi nào thì cảnh sát phải ghi ngay vào sổ kế hoạch và nhật ký tuần tra kiểm soát giao thông?",
+   "gold": "174932_p020_c01",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "163057_p024_c01",
+     "174932_p020_c01",
+     "174932_p020_c04",
+     "163057_p025_c02",
+     "163057_p024_c03"
+    ],
+    "vector": [
+     "163057_p024_c01",
+     "174932_p020_c01",
+     "174932_p020_c02",
+     "163057_p024_c02",
+     "174932_p020_c03"
+    ],
+    "rrf": [
+     "163057_p024_c01",
+     "174932_p020_c01",
+     "174932_p020_c04",
+     "163057_p024_c02",
+     "163057_p024_c03"
+    ],
+    "rerank": [
+     "174932_p020_c01",
+     "163057_p024_c01",
+     "174932_p020_c03",
+     "163057_p024_c03",
+     "174932_p020_c02"
+    ]
+   }
+  },
+  {
+   "id": "q145",
+   "style": "luật",
+   "question": "Cảnh sát giao thông lập biên bản vi phạm hành chính bằng hình thức nào khi phát hiện hành vi vi phạm hành chính thuộc trường hợp phải lập biên bản vi phạm hành chính",
+   "original": "Cảnh sát giao thông lập biên bản vi phạm hành chính bằng hình thức nào khi phát hiện lỗi phải lập biên bản?",
+   "gold": "163057_p020_c03",
+   "ranks": {
+    "bm25": {
+     "article": 2,
+     "chunk": 2
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "174932_p016_c03",
+     "163057_p020_c03",
+     "163057_p021_c02",
+     "174932_p017_c02",
+     "163057_p020_c02"
+    ],
+    "vector": [
+     "174932_p016_c03",
+     "163057_p020_c03",
+     "163057_p020_c02",
+     "174932_p017_c04",
+     "163057_p033_c06"
+    ],
+    "rrf": [
+     "174932_p016_c03",
+     "163057_p020_c03",
+     "163057_p020_c02",
+     "174932_p016_c02",
+     "169924_p001_c06"
+    ],
+    "rerank": [
+     "163057_p020_c03",
+     "174932_p016_c03",
+     "163057_p021_c02",
+     "174932_p017_c02",
+     "169924_p001_c06"
+    ]
+   }
+  },
+  {
+   "id": "q146",
+   "style": "luật",
+   "question": "Việc kiểm định an toàn kỹ thuật và bảo vệ môi trường đối với xe mô tô, xe gắn máy được quy định như thế nào",
+   "original": "Việc kiểm định đối với xe mô tô và xe gắn máy hiện nay được quy định như thế nào?",
+   "gold": "170620_p042_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p042_c02",
+     "170620_p042_c05",
+     "170620_p042_c06",
+     "172475_p083_c03",
+     "170620_p042_c04"
+    ],
+    "vector": [
+     "170620_p042_c02",
+     "173920_p053_c02",
+     "171712_p003_c04",
+     "171712_p003_c02",
+     "171712_p003_c03"
+    ],
+    "rrf": [
+     "170620_p042_c02",
+     "170620_p042_c04",
+     "173920_p053_c02",
+     "170620_p042_c03",
+     "170620_p041_c02"
+    ],
+    "rerank": [
+     "170620_p042_c02",
+     "170620_p042_c05",
+     "170620_p042_c06",
+     "170620_p042_c07",
+     "170620_p043_c01"
+    ]
+   }
+  },
+  {
+   "id": "q147",
+   "style": "luật",
+   "question": "Thời điểm bắt đầu tính thời hạn tước quyền sử dụng giấy phép trong hoạt động đường bộ được tính từ thời điểm nào trong trường hợp người có thẩm quyền đã tạm giữ được giấy phép",
+   "original": "Thời điểm bắt đầu tính thời hạn tước quyền sử dụng giấy phép trong hoạt động đường bộ được tính từ khi nào nếu đã tạm giữ được giấy phép?",
+   "gold": "185666_p021_c02",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "185666_p021_c02",
+     "173920_p005_c03",
+     "185666_p021_c03",
+     "173920_p005_c04",
+     "185666_p021_c04"
+    ],
+    "vector": [
+     "185666_p021_c02",
+     "173920_p005_c03",
+     "185666_p021_c01",
+     "185666_p021_c03",
+     "185666_p021_c05"
+    ],
+    "rrf": [
+     "185666_p021_c02",
+     "173920_p005_c03",
+     "185666_p021_c03",
+     "185666_p021_c01",
+     "185666_p021_c05"
+    ],
+    "rerank": [
+     "185666_p021_c02",
+     "185666_p021_c03",
+     "173920_p005_c03",
+     "173920_p005_c04",
+     "185666_p021_c05"
+    ]
+   }
+  },
+  {
+   "id": "q148",
+   "style": "đời thường",
+   "question": "Trách nhiệm của Ủy ban nhân dân cấp xã nơi gần nhất khi tiếp nhận tin báo về tai nạn giao thông đường bộ theo quy định pháp luật hiện hành.",
+   "original": "Khi nhận được tin báo về tai nạn giao thông thì ủy ban nhân dân nơi gần nhất phải làm gì?",
+   "gold": "170620_p081_c04",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "170620_p081_c04",
+     "170620_p081_c01",
+     "170620_p080_c01",
+     "170620_p080_c02",
+     "170620_p082_c04"
+    ],
+    "vector": [
+     "170620_p081_c04",
+     "170620_p081_c01",
+     "170620_p080_c02",
+     "170620_p081_c02",
+     "170620_p080_c01"
+    ],
+    "rrf": [
+     "170620_p081_c04",
+     "170620_p081_c01",
+     "170620_p080_c02",
+     "170620_p080_c01",
+     "170620_p081_c02"
+    ],
+    "rerank": [
+     "170620_p081_c04",
+     "170620_p081_c01",
+     "170620_p080_c01",
+     "172475_p021_c05",
+     "170620_p080_c02"
+    ]
+   }
+  },
+  {
+   "id": "q149",
+   "style": "luật",
+   "question": "quy định về các vị trí không được phép xây dựng và lắp đặt cột móng biển quảng cáo trong phạm vi đất dành cho đường bộ",
+   "original": "Những vị trí nào không được phép xây dựng và lắp đặt cột móng biển quảng cáo trong phạm vi hành lang an toàn đường bộ?",
+   "gold": "173895_p013_c01",
+   "ranks": {
+    "bm25": {
+     "article": 1,
+     "chunk": 1
+    },
+    "vector": {
+     "article": 2,
+     "chunk": 2
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "173895_p013_c01",
+     "172475_p018_c01",
+     "172475_p018_c04",
+     "172475_p032_c01",
+     "172475_p018_c03"
+    ],
+    "vector": [
+     "172475_p018_c01",
+     "173895_p013_c01",
+     "173895_p013_c03",
+     "172475_p018_c02",
+     "185666_p003_c06"
+    ],
+    "rrf": [
+     "173895_p013_c01",
+     "172475_p018_c01",
+     "172475_p018_c04",
+     "172475_p018_c02",
+     "173895_p013_c03"
+    ],
+    "rerank": [
+     "173895_p013_c01",
+     "172475_p018_c01",
+     "173895_p013_c02",
+     "172475_p018_c02",
+     "172475_p018_c03"
+    ]
+   }
+  },
+  {
+   "id": "q150",
+   "style": "đời thường",
+   "question": "Các trường hợp công trình cầu không phải lắp đặt biển báo hiệu hạn chế trọng tải xe theo quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ.",
+   "original": "Những cây cầu nào thì không phải đặt biển báo hiệu hạn chế trọng lượng xe?",
+   "gold": "166909_p007_c01",
+   "ranks": {
+    "bm25": {
+     "article": 3,
+     "chunk": 6
+    },
+    "vector": {
+     "article": 1,
+     "chunk": 1
+    },
+    "rrf": {
+     "article": 1,
+     "chunk": 2
+    },
+    "rerank": {
+     "article": 1,
+     "chunk": 1
+    }
+   },
+   "top5": {
+    "bm25": [
+     "166909_p008_c01",
+     "166909_p006_c01",
+     "166909_p007_c02",
+     "172475_p023_c09",
+     "170620_p011_c13"
+    ],
+    "vector": [
+     "166909_p007_c01",
+     "166909_p007_c03",
+     "166909_p007_c02",
+     "166909_p008_c05",
+     "166909_p006_c01"
+    ],
+    "rrf": [
+     "166909_p007_c02",
+     "166909_p007_c01",
+     "166909_p006_c01",
+     "166909_p008_c01",
+     "166909_p007_c03"
+    ],
+    "rerank": [
+     "166909_p007_c01",
+     "166909_p008_c01",
+     "166909_p006_c01",
+     "179198_p007_c06",
+     "166909_p007_c03"
+    ]
+   }
+  }
+ ]
+}
